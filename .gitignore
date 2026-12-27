@@ -6,6 +6,7 @@ dist
 __pycache__
 backend/ml/out
 backend/model
+backend/model-v3
 *.zip
 # notes and tools of the author
 .claude
