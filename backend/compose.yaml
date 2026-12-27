@@ -1,6 +1,7 @@
-# bash vps.sh                                     on the server that also runs PromptWall, see VPS.md
-# docker compose up -d --build                    the site on http://127.0.0.1:8080, for a proxy you already have
-# DOMAIN=example.com docker compose --profile https up -d --build     the site on https://example.com, with Caddy
+# Put ALLOWED_ORIGINS=https://the-address-of-the-page in a file .env first.
+# docker compose up -d --build                                          the API on http://127.0.0.1:8080, for a proxy you already have
+# DOMAIN=api.example.com docker compose --profile https up -d --build   the API on https://api.example.com, with Caddy
+# bash vps.sh https://the-address-of-the-page                           on the server that also runs PromptWall
 name: loansniff
 
 services:
@@ -9,6 +10,7 @@ services:
     restart: unless-stopped
     environment:
       MODEL_URL: http://model:8000
+      ALLOWED_ORIGINS: ${ALLOWED_ORIGINS:-}
       BEHIND_PROXY: "1"
     ports: ["127.0.0.1:${PORT:-8080}:8080"]
     networks: [inside, outside]
