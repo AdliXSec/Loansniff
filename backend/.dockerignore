@@ -1,0 +1,9 @@
+*
+!package.json
+!server.mjs
+!ml/serve.py
+!ml/clean.py
+!model/model.onnx
+!model/tokenizer.json
+!model/info.json
+!tests/model-samples.json

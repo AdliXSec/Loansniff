@@ -1,7 +1,7 @@
 {
-  "name": "loansniff",
-  "version": "1.0.0",
-  "description": "Looks for signs of a scam in a loan offer and shows what the loan really costs.",
+  "name": "loansniff-backend",
+  "version": "2.0.0",
+  "description": "The API of LoanSniff, in front of the scam model.",
   "private": true,
   "type": "module",
   "engines": { "node": ">=20.12" },
