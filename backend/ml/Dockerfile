@@ -1,4 +1,4 @@
-# The model service. Build it from the main folder: docker compose build model
+# The model service. Build it from the folder backend: docker compose build model
 FROM python:3.12-slim
 RUN pip install --no-cache-dir onnxruntime==1.32.0 tokenizers==0.23.3 numpy==2.5.5 && useradd --system loansniff && mkdir /app /model
 # The files come out of the training zip readable for their owner only, so set the rights here.

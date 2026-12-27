@@ -1,12 +1,14 @@
 node_modules
+dist
+.vercel
 .env
 .DS_Store
 __pycache__
-ml/out
-model
+backend/ml/out
+backend/model
 *.zip
 # notes and tools of the author
 .claude
 DEVPOST.md
 VPS.md
-ml/bongkar_train_v4.ipynb
+backend/ml/bongkar_train_v4.ipynb
