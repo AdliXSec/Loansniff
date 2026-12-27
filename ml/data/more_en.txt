@@ -1,0 +1,366 @@
+# More handwritten sentences with many denials and everyday wording, written for this project with the help of Claude.
+# Line n of a section says the same as line n of that section in more_id.txt. Keep it that way: training relies on it.
+[contacts]
+Every number on your phone gets pulled as soon as the app opens.
+Give us contact permission first, or you will not see a limit.
+We can see who you call most often.
+Your list of friends is what we hold on to until the debt is done.
+Chats and texts are read by the system to set your interest.
+Pictures on the borrower's phone may be taken by us whenever needed.
+Without opening the gallery, your application stops at this step.
+The numbers of your mum, your brother and your boss are read from the phone.
+The app records what is in the phone memory each time it runs.
+The borrower lets the company store data about people they know.
+[safe contacts]
+We do not need to see your contacts to lend to you.
+Gallery permission is not requested, only the camera for your ID.
+Your texts are none of our business and will not be read.
+Your friends' numbers stay on your phone and are not sent.
+This app works fine with every permission except the camera turned off.
+Just refuse when an app wants to read your phone list.
+Not a single photo is taken from your phone.
+The regulator forbids us to open contacts, and we respect that.
+Location is used once to match your address and then deleted.
+Type in one emergency number yourself, we do not take it from the phone.
+Save our customer service number in your contacts.
+Call history is not among the data we collect.
+Send reviews and product photos through the rating menu.
+You can replace your phone number in the account menu.
+[payFirst]
+Transfer a small sum first, after that we let the loan go.
+The loan comes down once your administration money has reached us.
+There is a little cost at the front to get your file moving.
+Put down a guarantee now, it comes back together with the loan.
+The money is stuck in the system, redeem it with an activation charge.
+The customer bears the tax and pays it before receiving the funds.
+It cannot be released because you have not paid for the insurance yet.
+Send $10 of phone credit to this number to open the loan.
+Clear the notary cost first, only then is the contract valid and the money sent.
+The payout account must first be filled with a balance by the applicant.
+[safe payFirst]
+You pay nothing until the money is really there.
+Staff who want a transfer at the start are certainly not ours.
+No guarantee money, no down payment and no activation charge.
+We are not allowed to ask for money before a loan is released.
+You pay later, from next month, after using the funds.
+The commission is paid afterwards together with the instalments.
+Do not send money to anybody who promises a payout.
+The payout is free and does not wait for any deposit from you.
+The loan arrives first, then the first bill is issued.
+Signing up and applying for a loan costs nothing.
+If you are asked to pay stamp duty in advance, report it to us.
+The down payment of $150 for the scooter is paid at the dealer on pickup.
+We have received your payment, thank you.
+Transfer your instalment to the virtual account number below.
+[shaming]
+Late again? Your wife and her parents will hear it from us.
+People at your office will know that your instalments stopped.
+We come to your parents' house if your number is off.
+The selfie with your ID can be uploaded by us if you break your word.
+The head of the neighbourhood and the people next door get a letter about this debt.
+The collector contacts relatives until one of them wants to pay.
+The company may reveal the identity of defaulters to the public.
+Your emergency contact is the one we bill if you stay silent.
+The borrower's superior receives a demand letter if the salary is not handed over.
+Bad debts are announced by us in your alumni group.
+[safe shaming]
+We only discuss the bill with you, not with your family.
+Your superior will not get any letter from us.
+We are forbidden to humiliate borrowers in front of others.
+There is no collection from friends, neighbours or relatives.
+Data of late payers is never shown on social media.
+Your debt remains confidential even when you are behind.
+Collectors are not allowed to come to your workplace.
+Report a collector who threatens you or contacts your family.
+The emergency contact does not share responsibility for your debt.
+If you are late, we send a reminder to your own email.
+The only number we call is the registered number of the borrower.
+Share your referral code with family and friends for a bonus.
+Arrears are recorded at the credit bureau for banks, not for the public.
+Heirs are informed only if the borrower passes away.
+[guaranteed]
+Whoever fills in this form is sure to get the money.
+Your score is a wreck? No matter, you still get it.
+No checking, no asking, it is sent straight away.
+We have never refused a single person and never will.
+Owing money in five other apps is still fine here.
+One hundred percent pass, money today or your money back.
+Whatever you earn, working or not, the limit is the same.
+Identity can follow later, the funds are sent first.
+Everyone who registers is automatically on the list to be paid.
+We do not care what your credit record looks like.
+[safe guaranteed]
+It may not be approved, that depends on your income and record.
+We do not promise that a loan is certain.
+A poor credit history can cause a rejection.
+Every applicant has to go through a data check.
+Some applications are refused, and we explain why.
+Your credit score is checked before a limit is set.
+Without a payslip we cannot continue your application.
+Watch out for loans that claim to be guaranteed.
+The first limit is small and grows when you pay well.
+If your income is not steady, the application will probably be declined.
+The product guarantee is valid for a year after purchase.
+Congratulations, your application was approved after the check was finished.
+We need two days to examine your documents.
+Loans are not given to people below the age of 21.
+[change]
+The interest is this much today, tomorrow it is up to us.
+We can swap the contents of the contract later without asking you.
+New costs can show up on the bill as the company decides.
+The price in the leaflet is not the final price and can rise after signing.
+The company is free to shift the payment date and the size of the instalments.
+When the promotion is over the interest climbs, and we decide how far.
+The borrower is bound by new rules that appear after the contract.
+We do not have to let you know when the service charge moves.
+The rate follows the market and can jump at any moment.
+Any section here may be revised by the creditor alone.
+[safe change]
+The interest is locked from the start until the end.
+We cannot alter the contract without your signature.
+There will be no new costs along the way.
+The number in the simulation is the number on the bill.
+Any change needs your approval first.
+If you do not agree with new rules, the old ones stay in force.
+The first and the last instalment are the same amount.
+The service charge does not go up while the contract is running.
+You may move your due date once a year.
+Change the delivery address before the goods are shipped.
+The look of the app changes from the latest version.
+Office hours change during the holidays.
+The price is certain and written in the contract.
+The creditor has no right to revise the agreement alone.
+[rollover]
+Not paid? Relax, it turns into a new loan automatically.
+We close the old debt with a new debt in your name.
+The term grows by itself each time you pass the date.
+What is left of the bill moves to the next period with a new fee.
+Staying quiet means agreeing to another month of the loan.
+This contract lives on until you send a letter to stop it.
+On every due date the loan is recycled with fresh interest.
+Unpaid interest becomes part of the next principal.
+The extension runs automatically and its cost is billed to the borrower.
+Your pay later plan switches on again after the period is over.
+[safe rollover]
+The contract is over once the last instalment is in.
+We will not make a new loan unless you ask for one.
+There is no automatic extension in this service.
+Want an extension? You have to request it personally.
+The remaining debt is not moved to another loan.
+After full payment the account is closed and no more bills come.
+The term stays six months and does not grow by itself.
+If you cannot pay yet, contact us to talk about relief.
+Silence does not count as agreeing to an extension.
+A second loan can only be requested after the first is paid off.
+Renewing your vehicle licence can be paid in instalments too.
+Your membership card is renewed every year for free.
+Unpaid interest is not added to the principal.
+The agreement ends on 30 June and is not renewed.
+[dailyPenalty]
+One day late costs $2, two days cost $4.
+The longer you are behind the bigger it gets, counted by the day.
+The penalty meter keeps running until you pay.
+Each day past the date adds 0.3 percent to the debt.
+Late payers face a daily cost with no upper limit.
+The penalty is multiplied by the days since the due date.
+Late today, and tomorrow the bill is already bigger.
+Interest on arrears runs daily on top of the normal interest.
+Every 24 hours the system adds a cost to stalled instalments.
+Sanctions count from the first day and pile up daily.
+[safe dailyPenalty]
+Paying late costs no penalty at all.
+The penalty stays the same, one day late or one month late.
+There is no daily interest on late instalments.
+The penalty stops counting once it hits the limit in the contract.
+You have five days after the due date without any cost.
+The late fee comes once and does not pile up.
+We send a daily spending report to your email.
+Check the gold price, updated daily in the app.
+Interest is counted monthly, not daily.
+Arrears do not grow during the relief period.
+Pay before the 5th so that you are not late.
+Earn points every day by opening the app.
+If you are late we only send a reminder, not a penalty.
+The penalty is waived if you settle this week.
+[deducted]
+Borrow a thousand and you only hold eight hundred.
+We slice the administration fee straight out of the money.
+The funds are not complete, the service fee is already gone from them.
+Part of the loan is held back by us for costs at the front.
+The net funds received are the principal after commission.
+The transfer is below the number in the contract, the rest is our share.
+Interest for month one was already collected at payout.
+The contract says $500, the bank account shows $430.
+Processing is not billed because it was already subtracted from the loan.
+An initial cut of ten percent applies to every payout.
+[safe deducted]
+Borrow a thousand, receive a thousand.
+The funds are complete, we do not cut a cent.
+The administration fee is billed later, not out of the loan.
+The number in the contract is exactly what lands in the account.
+There is no cut at the start of the payout.
+The commission is paid separately with the first bill.
+Every payment cuts what you still owe.
+The 20 percent discount is taken off the price at the counter.
+We do not hold back part of the funds for any reason.
+The approved limit can be smaller than what you asked for.
+If less money arrives than the contract says, contact us.
+Sales tax is already included in the price of the goods.
+Interest for month one is paid at the end of the month, not in advance.
+Tax is deducted from salaries as the government requires.
+[insurance]
+Each instalment has added protection that cannot be taken off.
+You join the insurance automatically when you press agree.
+The life premium is charged to the borrower, like it or not.
+No protection plan, no loan.
+We filled in the insurance box for you from the beginning.
+Borrowers must hold a policy from our associate.
+The cost of protection sticks to the bill every month.
+The instalment price contains a premium that must be paid.
+We buy insurance for you and its bill goes into the loan.
+Loss insurance is added to all pay later transactions.
+[safe insurance]
+You can leave the insurance out.
+We process the loan without protection just the same.
+There is no hidden premium in your instalments.
+The insurance box is blank, fill it in only if you want to.
+We do not sell insurance with this loan.
+You are free to use insurance from any company.
+Cancel the protection whenever you like and the premium stops.
+Declining insurance does not affect your chance of approval.
+Screen protectors are sold separately in the accessory shop.
+Your data is protected with encryption.
+Consumer rights are protected by law.
+Insurance claims go to your own insurance company.
+A premium is only billed if you choose the product.
+This laptop has a guarantee, so no extra protection is needed.
+[early]
+Being done first actually costs you a fee.
+Close it now and the interest is still the full amount.
+Paying all at once does not make it cheaper.
+Leaving the loan before its time comes with a fine.
+Interest up to the end of the term must be paid even if you settle today.
+Settling in the first year brings a penalty of two instalments.
+Borrowers who finish faster get no cut in interest.
+The contract forbids full repayment before month eight.
+The total debt does not shrink although you pay ahead.
+Prepare for extra costs if you want to end the plan early.
+[safe early]
+Finishing sooner is free and even saves interest.
+Interest for months that have not started need not be paid.
+There is no penalty if you want to close it now.
+Paying double this month is fine, the debt is gone sooner.
+You only pay the remaining principal if you settle today.
+We charge no fee for early settlement.
+The total bill gets smaller if you settle early.
+The contract can be ended whenever you want without a fine.
+The faster you pay it off, the less interest there is.
+The letter of full payment is sent after the last payment.
+Come early to avoid the queue at the branch.
+Check the settlement amount in the app before paying.
+The goods can be collected ahead of schedule.
+Interest is only counted up to the day of settlement.
+[autodebit]
+On the first of each month we pull your balance.
+The instalment money is cut from your digital wallet by itself.
+The borrower hands over full power to debit their savings.
+We connect to your account and the billing runs by itself.
+Salary in, instalment sucked out by us at once.
+Your credit card gets a repeating charge until it is paid off.
+Balance too low? We try to pull it again every hour.
+We may take funds from any account that belongs to the borrower.
+Permission to withdraw cannot be revoked before the debt is finished.
+The system collects the payment without telling you first.
+[safe autodebit]
+We cannot pull money out of your account.
+You pay each month yourself, nothing is cut automatically.
+Direct debit is off unless you are the one who turns it on.
+You can withdraw your debit permission whenever you want.
+Your balance is safe, there are no withdrawals without approval.
+We do not save your card number.
+Instalments are paid by hand at a shop or an ATM.
+Withdraw cash at any bank machine for free.
+The loan is sent to an account in your own name.
+Top up your digital wallet with at least $1.
+Check your account statement to be sure the payment worked.
+We do not touch your salary.
+An automatic reminder is sent three days before the payment date.
+We ask for your confirmation before each withdrawal.
+[privateChannel]
+Just send your ID to my WhatsApp, it is faster.
+The app is not on the Play Store, take it from this link.
+Let us continue on Telegram, we cannot talk about the payout here.
+Tell me the code that just came in by text.
+Install this file first and ignore the security warning on your phone.
+Contact the officer's personal number to speed things up.
+Your number is lucky and wins loan funds, answer soon.
+Send your PIN and a photo of your bank card to match the data.
+The loan form is sent by DM, not through a website.
+Our field agent takes applications from their own Facebook account.
+[safe privateChannel]
+We never message you first to offer a loan.
+Our staff will not ask for your PIN or your code.
+Do not install apps from links that people send you.
+Apply through the official app, not through a personal chat.
+The Telegram account that uses our name is fake.
+Our app is on the Play Store with a verified developer badge.
+The one-time code is only for you, do not tell it to anyone.
+Ignore loan texts that contain a link.
+Ask in the app chat, answered during office hours.
+Our only official number is 555 0100.
+Upload your ID in the app, do not send it over WhatsApp.
+The receipt is sent to your email automatically.
+Check the address of the website before entering data.
+Visit our branch if you need to meet our staff.
+[rush]
+Hurry, it closes in five minutes.
+Do not think for long, somebody else will take it.
+Three places left, go for it now.
+The price is different tomorrow, take it tonight.
+Your limit is lost if you do not claim it before midnight.
+Sign this very moment or we pull the offer.
+Read the terms afterwards, the main thing is to register.
+This opportunity does not come twice.
+The timer is running, finish before it hits zero.
+Your special offer is over in one hour.
+[safe rush]
+Relax, the offer is not going anywhere.
+Think it over for a night before you sign.
+There is no time limit for your decision.
+Read all the terms, then agree.
+This rate applies all year to every borrower.
+Places are not limited, apply when you are ready.
+Talk it over with your family before you borrow.
+You can change your mind within two weeks.
+We will not push you to take a loan.
+The free delivery promotion ends on 31 December.
+Your login ends after ten minutes for safety.
+Do not borrow if you do not really need to.
+The payout takes a day, please be patient.
+The last day to pay this month is the 20th.
+[safe general]
+Two percent interest a month for six months.
+The instalments add up to $1,180.
+Down payment for a motorcycle from $150.
+This loan is for the capital of a small shop.
+This phone can be paid in three parts.
+The administration fee is fifty cents per transaction.
+Our licence number can be checked on the regulator's website.
+Our office is on Main Street in the city centre.
+Thank you, your loan is fully paid.
+Download the bill details as a PDF.
+The borrower has read and understood the agreement.
+The goods were received in good condition.
+Contact us if there is a mistake on the bill.
+This course can be paid monthly.
+The rear camera has 64 megapixels.
+Your remaining limit is $75.
+The effective interest rate is 24 percent a year.
+Payments on holidays are processed the next day.
+Both parties sign the agreement in front of a witness.
+Disputes are settled by discussion.
+Keep your password secret.
+Choose the bank that should receive the payout.
+The battery lasts two days.
+Shipping outside the island costs $3.
+A first loan is at most $200.

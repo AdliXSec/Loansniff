@@ -1,0 +1,385 @@
+# Synthetic training sentences, written for this project with the help of Claude. Not copied from any lender.
+[contacts]
+The app needs permission to read your address book.
+By installing the app you let us collect the phone numbers on your device.
+We upload your contact list to our servers for scoring.
+You must allow access to your photo library to continue.
+We scan your text messages to check your income.
+Your call history will be stored while the loan is open.
+We may copy the names and numbers of everyone in your phone.
+Loans are only processed when every permission, including contacts, is switched on.
+The lender can view images and files kept on your phone.
+Access to your gallery is required for verification.
+We gather data from your phonebook, messages and storage.
+You agree that we may look through your personal photos.
+Our software reads incoming SMS from your bank.
+Without access to your friends list we cannot give you a limit.
+We keep a copy of your contacts as security for the loan.
+The borrower grants full access to the memory of the device.
+Tap agree to share your entire phonebook with us.
+Your saved numbers help us decide how much you can borrow.
+We monitor messages and calls on the registered phone.
+The application imports all people saved on your SIM card.
+[payFirst]
+Send the processing fee first and we will release the money.
+Your loan is approved, just pay the tax to receive it.
+A security deposit must reach us before we can pay out.
+You need to buy insurance up front to unlock the funds.
+Please wire the activation fee to our agent to get your cash.
+The money is transferred once your advance payment has arrived.
+Pay a refundable deposit to prove that you are serious.
+Your account is frozen, send $100 to unlock the loan.
+Applicants cover the verification cost in advance.
+Make the first instalment now and the loan will follow.
+We need gift cards worth $50 to confirm your identity.
+Settle the legal fee today so that the loan is not cancelled.
+Before any funds are sent, you must top up your wallet.
+An upfront charge is needed to start the transfer.
+You entered a wrong account number, pay the correction fee to receive the loan.
+Registration costs $30 and must be paid prior to approval.
+Once we get your guarantee money, the loan is on its way.
+The release code is sent after you pay the officer.
+Deposit ten percent of the amount to activate the payout.
+We hold your loan until the customs charge has been paid.
+[shaming]
+If you fall behind, we will tell the people close to you.
+We may inform your relatives about the unpaid balance.
+Your boss will hear from us if you miss a payment.
+Late borrowers will be named on social media.
+Everyone in your phone will receive a message about this debt.
+Your photo may be published if you do not pay.
+Our agents can visit your workplace and speak to your manager.
+We reserve the right to discuss your debt with your neighbours.
+Emergency contacts will be asked to pay when you default.
+Your references will be called until the debt is settled.
+You accept that your parents or spouse are told about missed payments.
+We can report your arrears to your school or university.
+Collectors may message your colleagues.
+Your debt can be shared with third parties who know you.
+Family members will be held responsible for the loan.
+We will create a group chat with your friends to discuss what you owe.
+Defaulters are listed publicly on our website.
+Our team may call people on your contact list to collect the debt.
+We will let your community know that you did not pay.
+Expect us at your family home if the balance is not cleared.
+[guaranteed]
+Everyone is approved, no questions asked.
+Bad credit? We accept you anyway.
+We never look at your credit history.
+Get cash without proof of income or identity.
+Nobody is turned down here.
+Approval is certain even if other lenders refused you.
+Your application will be accepted no matter what.
+No documents, no verification, instant money.
+We promise a loan to every person who signs up.
+Unemployed? You still get the full amount.
+All applications pass automatically.
+Blacklisted borrowers are welcome and always accepted.
+We do not ask whether you can afford it.
+You cannot be rejected.
+Instant acceptance for anyone, regardless of past defaults.
+Zero chance of being declined.
+Skip the checks and receive your cash.
+Your score does not matter, the loan is yours.
+We say yes to every single customer.
+Any amount you ask for will be granted.
+[change]
+We can raise the interest rate whenever we like.
+The lender may modify this agreement on its own.
+Fees are subject to revision during the loan.
+Your monthly payment may go up later.
+We reserve the right to add new charges.
+By continuing to use the service you accept any updated terms.
+The company can alter the due date at its sole discretion.
+Rates are variable and set by us.
+New conditions apply immediately without telling you.
+The introductory rate ends after the first month and will increase.
+We are not required to inform you when prices change.
+The contract may be amended by the lender after signing.
+The amounts shown are not binding and may differ in the final bill.
+Our current price list always replaces the one you signed.
+The lender may shorten the term if it sees fit.
+Interest can be adjusted from time to time by the company.
+We may unilaterally revise the penalty rate.
+Terms are updated on our website and take effect at once.
+Your limit and rate are recalculated at any moment.
+The cost of the loan can rise as market conditions change.
+[rollover]
+An unpaid balance is moved into a new loan.
+If you do not repay, the term is extended by 30 days for an extra fee.
+The loan continues until you cancel it in writing.
+We open another loan to pay off the old one.
+Your debt rolls over to the next period.
+The agreement renews itself every month.
+Outstanding amounts are refinanced at the end of the term.
+Missing the due date means you accept an extension with new charges.
+The remaining debt becomes the principal of a fresh loan.
+Unless you object, the loan starts again on the due date.
+We will lengthen the loan on our own if your payment is not received.
+Each renewal adds another processing fee.
+The contract is prolonged without asking you again.
+At maturity the loan is replaced by a new one with new interest.
+Your plan keeps going until it is stopped by you.
+Silence is treated as consent to extend the loan.
+The balance carries forward into the following cycle with a fee.
+Unpaid instalments are rolled into another advance.
+A new term begins by itself when the old one ends.
+The lender renews the loan each payday until it is paid in full.
+[dailyPenalty]
+For every day you are late, 1% is added to your bill.
+Overdue accounts are charged $5 for each day.
+The penalty keeps growing until you pay.
+After the due date, extra interest is calculated daily.
+Your debt increases every 24 hours while unpaid.
+We add two percent to the balance for each day of delay.
+Late borrowers face a charge that accrues day by day.
+The longer you wait, the more you owe each day.
+Default interest of 0.8% applies per calendar day.
+One day overdue costs $10, two days cost $20.
+Arrears are multiplied by the number of days missed.
+Charges build up from the first day after the deadline.
+A daily surcharge applies to missed instalments.
+Being late doubles the interest for each day that passes.
+Fines run without limit until the account is settled.
+The fee for overdue payment depends on how many days have passed.
+Missed payments attract a cost of $3 every single day.
+Interest on arrears compounds every day.
+We bill you for each day that the payment is outstanding.
+Penalties continue to pile up day after day.
+[deducted]
+The amount you receive is lower because the fee is taken out first.
+Our service charge is withheld from the payout.
+You borrow $500 and get $430 in your account.
+We keep 10% of the loan to cover our costs.
+The first month of interest is subtracted from the money we send.
+Funds are paid out net of all charges.
+The origination fee comes out of your loan proceeds.
+The transfer will be smaller than the contract amount.
+Costs are taken from the loan before it reaches you.
+You repay the full sum although you receive only 85% of it.
+The platform fee is settled from the disbursed amount.
+Your payout equals the principal minus fees.
+We retain part of the loan as an administration charge.
+There is nothing to pay up front, we simply reduce the amount we send.
+The handling fee is cut from the approved loan.
+Net proceeds after charges are $1,700 on a $2,000 loan.
+Fees are offset against the money you get.
+The lender subtracts its commission at payout.
+Less money arrives than you signed for, because of our costs.
+What reaches your bank is the loan after fees.
+[insurance]
+Every loan comes with payment protection that you pay for.
+The premium is added to your monthly bill.
+Borrowers are enrolled in our credit life policy.
+Device protection is switched on when you choose instalments.
+You must take out cover with our partner to get the loan.
+A protection plan of $4 per month is bundled with this offer.
+By applying you agree to join the insurance programme.
+The cost of cover is calculated on the full loan amount.
+We sign you up for a policy with an affiliated insurer.
+The protection fee cannot be removed.
+Your bill contains a premium for loss of income cover.
+The box for payment protection is already ticked.
+The loan will not be granted without a protection plan.
+All purchases on credit carry an added cover charge.
+Credit insurance is a condition of this agreement.
+A policy is attached to each instalment plan.
+You will be billed for warranty and protection together with the loan.
+Premiums are paid by the borrower for the whole term.
+Coverage is bought on your behalf and charged to you.
+Each instalment has a two percent protection surcharge.
+[early]
+Closing the loan ahead of time costs 5% of the balance.
+You will not save any interest by paying it off sooner.
+All interest until the end of the term is due when you settle.
+A penalty applies if you clear the debt before the last month.
+Paying in full today does not lower the total.
+Prepayment is subject to a charge.
+There is no rebate for finishing the plan ahead of schedule.
+You still owe every instalment even if you repay in the second month.
+Borrowers who settle early must compensate the lender.
+Interest for the remaining months is kept by us after full payment.
+An exit fee is charged when the loan is closed before maturity.
+Extra payments do not reduce the interest.
+The loan cannot be repaid in the first six months without a fine.
+Early closure requires three months of additional interest.
+The total cost stays the same however quickly you pay.
+Settling your account ahead of the due date brings an administration cost.
+We do not refund interest if you pay off the loan sooner.
+If you want out before the end, a termination fee is due.
+Getting rid of the debt sooner will cost you extra.
+Paying ahead gives you no discount at all.
+[autodebit]
+Payments are taken from your bank account on the 5th of each month.
+You authorise us to withdraw money from your account.
+We will charge your card when the bill is due.
+Your wallet balance is reduced by itself on the billing date.
+The lender may pull funds from any account you have linked.
+Your salary will be used for the instalment as soon as it arrives.
+If there is not enough money, we try the withdrawal again the next day.
+The borrower gives a standing mandate to collect payments.
+Recurring payments are enabled once the loan is approved.
+We can debit your savings without further confirmation.
+Instalments leave your account without any action from you.
+Your registered card is billed every two weeks.
+We hold the right to take overdue amounts directly from your bank.
+Money is drawn from your balance on every payday.
+Your bank sends us the payment each month under this mandate.
+Funds in linked accounts are collected as soon as the bill is issued.
+The system takes the instalment, you do not pay by hand.
+You allow us to use your debit card for repeat charges.
+We may empty the balance of your wallet to cover the debt.
+The amount owed is swept from your checking account.
+[privateChannel]
+Download our app from this link, it is not in the store.
+Message our agent on a personal number to apply.
+Install the file we sent you to continue.
+Send a photo of your ID card to this phone number.
+Applications are only handled over Telegram.
+Click the link in this text message to claim your loan.
+Turn off Play Protect before installing the app.
+Continue in a private conversation with our officer to get paid.
+DM us on Instagram with your bank details.
+Congratulations, your number was selected for a loan, reply to this message.
+Allow installs from unknown sources to go on.
+Contact the manager directly on his mobile for a better deal.
+Our agent will send a download link outside the app store.
+Reply YES with your account number to receive the cash.
+Tell the operator the code you received to activate your account.
+The form is filled in by chatting with our staff member.
+We offer loans by text to selected phone numbers.
+Add our account in your messenger to start the process.
+Get the special version of the app from a file sharing site.
+Email your passport and card details to our personal address.
+[rush]
+This offer disappears in 10 minutes.
+Apply before all places are taken.
+Tomorrow the rate goes up, so act now.
+Only five spots left at this price.
+Take it now or lose it.
+This is your final opportunity to get a high limit.
+The fee discount stops at midnight.
+Sign right away, this deal will not return.
+Time is running out, complete your application.
+Accept within one hour or your limit is withdrawn.
+Do not think twice, decide now.
+For tonight only, half the interest.
+First come, first served, very few loans remain.
+The countdown has started, claim your money.
+If you do not accept today, your approval expires.
+Flash deal, do not wait any longer.
+Be quick, almost everything is gone.
+Just for the first 100 people today.
+A once in a lifetime deal that you cannot miss.
+You have to answer immediately to keep this rate.
+[safe]
+We do not ask for access to your contacts or photos.
+The app only uses the camera, microphone and location.
+The camera is used to take a picture of your ID.
+Your address book is never read or stored.
+You can refuse the location permission and still use the app.
+Your personal data is protected by law.
+Contact our help desk at 555 0100.
+Enter your current phone number.
+We never charge anything before you receive the loan.
+There is nothing to pay until the money is in your account.
+Beware of people who ask for a transfer in our name.
+The first instalment is due one month after you receive the loan.
+You can pay by bank transfer.
+Money is sent to your account within one business day.
+Our staff will never ask you for a deposit.
+We will not contact your family or friends about your debt.
+Collection is only directed at the borrower.
+Your emergency contact is used only to find out where you are.
+Loan details are not shared with your employer.
+Invite a friend and earn points.
+Collectors must show identification and be polite.
+Payment history is reported to the credit bureau as the law requires.
+Applications may be declined if the conditions are not met.
+We check your credit history before we lend.
+Approval depends on whether you can afford the payments.
+Please attach a payslip and a copy of your ID.
+Not every application is approved.
+Applicants must be at least 21 and have a regular income.
+You will hear about our decision within two working days.
+The interest rate is fixed for the whole term.
+Your monthly payment will not change.
+Changes to the agreement need your written consent.
+We tell you 30 days before a fee changes and you may refuse.
+The rate is stated clearly on the first page.
+You can change your email address in your profile.
+Change your password regularly.
+The loan is not extended unless you ask for it.
+The contract ends when the last instalment is paid.
+You may close your account once everything is paid.
+The term of the loan is six months.
+Choose a term of 3, 6 or 12 months.
+The loan is finished when every bill is paid.
+You can request an extension in writing.
+There is no penalty during the seven day grace period.
+We do not charge late fees.
+The late fee is a single charge of $10 and does not grow.
+Pay on time to keep a good credit record.
+A reminder is sent three days before the due date.
+The total of late charges is capped and written in the contract.
+Your points balance is updated every day.
+The shop is open every day from 8 to 8.
+You receive the full amount without reductions.
+No fee is taken from the loan.
+The sum that arrives equals the sum you borrow.
+The fee is billed with the first instalment.
+Shipping is included in the price.
+Get 10% off your first purchase.
+The administration fee of $10 is shown on the bill.
+Insurance is optional and you can decline it.
+This loan has no insurance.
+You are free to choose whether you want extra cover.
+Insurance is sold separately and does not affect approval.
+You can repay early at no cost.
+Interest for the remaining months is dropped if you pay sooner.
+Overpay whenever you want without a penalty.
+Paying off the loan today saves you the interest of next month.
+Ask us for the amount needed to close the loan.
+You pay by yourself at a bank, a shop or online.
+We never take money from your account without permission.
+Automatic payment can be turned off in the settings.
+Direct debit is off unless you switch it on.
+Keep the receipt of your payment.
+The payment code is valid for 24 hours.
+Download our official app from the App Store or Google Play.
+Apply only in the official app, not by private message.
+We never offer loans by text message.
+Do not share your one time code with anyone, including our staff.
+Visit your nearest branch for help.
+Customer service is available in the app.
+Our licence number is listed on the website of the regulator.
+Take your time, this offer is valid until the end of the year.
+You have 14 days to cancel the loan at no cost.
+There is no hurry, read the contract carefully.
+Borrow only what you need and can repay.
+Free shipping is available throughout December.
+The company is licensed and supervised by the financial authority.
+Flat interest of 1% per month for 12 months.
+Price $300, paid in four instalments of $75.
+Loans from $100 to $5,000.
+A single administration fee of $15 applies.
+Instalments are due on the 10th of each month.
+The payment deadline is the 25th of every month.
+The total amount payable is $1,320.
+The loan can be used for school fees or a small business.
+A 14 inch laptop with a one year warranty.
+Goods are delivered two days after payment.
+Free delivery on orders over $50.
+A new phone with a 50 megapixel camera.
+You can calculate your instalments on the product page.
+All costs are shown before you sign.
+Thank you for using our service.
+Frequently asked questions are answered on the help page.
+This agreement is governed by the laws of the country.
+A copy of the contract is sent to your email.
+The borrower must read the whole agreement.
+Complaints are answered within ten working days.
+Disputes are settled by an independent body.
+The lender is a registered legal entity.
+The borrower confirms that the information given is correct.
+The principal is the amount stated on page one.

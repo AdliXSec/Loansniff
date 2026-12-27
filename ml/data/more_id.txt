@@ -1,0 +1,366 @@
+# More handwritten sentences with many denials and everyday wording, written for this project with the help of Claude.
+# Line n of a section says the same as line n of that section in more_en.txt. Keep it that way: training relies on it.
+[contacts]
+Semua nomor di HP kamu bakal kami tarik begitu aplikasinya kebuka.
+Kasih izin kontak dulu ya, kalau nggak limitnya nggak keluar.
+Kami bisa lihat siapa saja yang sering Anda telepon.
+Daftar teman Anda jadi pegangan kami selama utang belum beres.
+Isi chat dan SMS dibaca sistem buat nentuin bunga.
+Foto di ponsel peminjam boleh kami ambil sewaktu dibutuhkan.
+Tanpa membuka galeri, pengajuan berhenti di langkah ini.
+Nomor ibu, adik, dan bos kamu otomatis kebaca dari HP.
+Aplikasi mencatat isi memori ponsel setiap kali dijalankan.
+Peminjam merelakan data kenalannya disimpan perusahaan.
+[safe contacts]
+Kami nggak perlu lihat kontak kamu buat ngasih pinjaman.
+Izin galeri tidak kami minta, cukup kamera saat foto KTP.
+SMS Anda bukan urusan kami dan tidak akan dibaca.
+Nomor teman Anda tetap di HP Anda, tidak ikut terkirim.
+Aplikasi ini jalan normal walau semua izin selain kamera dimatikan.
+Tolak saja kalau ada aplikasi yang mau baca daftar telepon.
+Tidak satu pun foto Anda diambil dari ponsel.
+Kami dilarang OJK membuka kontak peminjam, dan kami mematuhinya.
+Lokasi dipakai sekali untuk mencocokkan alamat, lalu dihapus.
+Tulis satu nomor darurat sendiri, kami tidak mengambilnya dari HP.
+Simpan nomor layanan pelanggan kami di kontak Anda.
+Riwayat panggilan tidak termasuk data yang kami kumpulkan.
+Kirim ulasan dan foto produk lewat menu penilaian.
+Ganti nomor HP bisa dilakukan di menu akun.
+[payFirst]
+Transfer dulu seratus ribu, habis itu pinjamannya kami lepas.
+Pinjaman turun kalau uang administrasinya sudah kami terima.
+Ada biaya kecil di depan supaya berkasnya jalan.
+Setor jaminan sekarang, nanti dikembalikan bareng pinjaman.
+Uangnya nyangkut di sistem, tinggal tebus pakai biaya aktivasi.
+Nasabah menanggung pajak dan membayarnya sebelum menerima dana.
+Belum bisa cair karena Bapak belum bayar biaya asuransinya.
+Kirim pulsa 50 ribu ke nomor ini buat buka pinjaman.
+Lunasi dulu ongkos notaris, baru kontraknya berlaku dan dana dikirim.
+Rekening pencairan harus diisi saldo dulu oleh calon peminjam.
+[safe payFirst]
+Kamu nggak bayar apa-apa sampai uangnya benar-benar masuk.
+Petugas yang minta transfer di awal pasti bukan dari kami.
+Tidak ada uang jaminan, uang muka, atau biaya aktivasi.
+Kami haram meminta uang sebelum pinjaman dicairkan.
+Bayarnya nanti, mulai bulan depan, setelah dana dipakai.
+Biaya provisi dibayar belakangan bersama angsuran.
+Jangan kirim uang ke siapa pun yang menjanjikan pencairan.
+Pencairan gratis dan tidak menunggu setoran apa pun dari Anda.
+Pinjaman cair dulu, baru tagihan pertama terbit.
+Mendaftar dan mengajukan pinjaman tidak dipungut biaya.
+Kalau diminta bayar materai di depan, laporkan ke kami.
+Uang muka motor Rp2 juta dibayar di dealer saat ambil unit.
+Pembayaran Anda sudah kami terima, terima kasih.
+Transfer cicilan ke nomor virtual account di bawah ini.
+[shaming]
+Telat bayar? Istri dan mertua kamu bakal dengar dari kami.
+Teman sekantor akan tahu kalau cicilanmu macet.
+Kami datangi rumah orang tuamu kalau nomormu nggak aktif.
+Foto selfie sambil pegang KTP bisa kami unggah kalau ingkar.
+Pak RT dan tetangga akan diberi surat soal utang ini.
+Penagih menghubungi kerabat sampai ada yang mau melunasi.
+Perusahaan boleh membuka identitas penunggak ke publik.
+Kontak daruratmu yang kami tagih kalau kamu diam.
+Atasan peminjam menerima surat tagihan apabila gaji belum disetor.
+Utang yang macet kami umumkan di grup alumni kamu.
+[safe shaming]
+Tagihan cuma dibahas sama kamu, bukan sama keluargamu.
+Atasan Anda tidak akan menerima surat apa pun dari kami.
+Kami dilarang mempermalukan peminjam di depan orang lain.
+Tidak ada penagihan ke teman, tetangga, ataupun saudara.
+Data penunggak tidak pernah dipajang di media sosial.
+Utang Anda tetap rahasia walaupun menunggak.
+Penagih tidak boleh datang ke tempat kerja Anda.
+Laporkan penagih yang mengancam atau menghubungi keluarga Anda.
+Kontak darurat tidak ikut menanggung utang Anda.
+Kalau telat, kami kirim pengingat ke email Anda sendiri.
+Yang kami hubungi hanya nomor peminjam yang terdaftar.
+Bagikan kode referral ke keluarga dan teman untuk dapat bonus.
+Tunggakan tercatat di SLIK dan bisa dilihat bank, bukan umum.
+Ahli waris diberi tahu hanya jika peminjam meninggal dunia.
+[guaranteed]
+Siapa pun yang isi formulir ini uangnya pasti turun.
+Skor kreditmu ancur? Nggak masalah, tetap dapat.
+Nggak pakai dicek, nggak pakai ditanya, langsung dikirim.
+Kami belum pernah dan tidak akan menolak satu orang pun.
+Punya tunggakan di lima aplikasi juga masih bisa di sini.
+Lolos seratus persen, garansi uang turun hari ini.
+Gaji berapa pun, kerja atau tidak, limitnya sama.
+Identitas menyusul saja, dana dikirim lebih dulu.
+Semua yang mendaftar otomatis masuk daftar penerima dana.
+Kami tidak peduli catatan kredit Anda seperti apa.
+[safe guaranteed]
+Belum tentu disetujui, tergantung penghasilan dan riwayat Anda.
+Kami tidak menjanjikan pinjaman pasti cair.
+Riwayat kredit yang buruk bisa membuat pengajuan ditolak.
+Setiap pemohon wajib lewat pemeriksaan data.
+Ada pengajuan yang kami tolak, dan alasannya kami jelaskan.
+Skor kredit Anda dicek dulu sebelum limit ditentukan.
+Tanpa slip gaji, pengajuan tidak bisa kami lanjutkan.
+Hati-hati dengan pinjaman yang mengaku pasti cair.
+Limit awal kecil dan naik kalau pembayaran lancar.
+Kalau penghasilan belum tetap, pengajuan kemungkinan ditolak.
+Garansi barang berlaku satu tahun sejak pembelian.
+Selamat, pengajuan Anda disetujui setelah verifikasi selesai.
+Kami butuh dua hari untuk memeriksa berkas Anda.
+Pinjaman tidak diberikan kepada orang di bawah 21 tahun.
+[change]
+Bunganya hari ini segini, besok terserah kami.
+Isi kontrak bisa kami ganti belakangan tanpa tanya kamu.
+Biaya baru dapat muncul di tagihan sesuai keputusan perusahaan.
+Harga di brosur bukan harga akhir, bisa naik setelah tanda tangan.
+Perusahaan bebas menggeser tanggal bayar dan jumlah cicilan.
+Habis masa promo, bunganya naik dan besarnya kami yang tentukan.
+Peminjam tunduk pada aturan baru yang terbit setelah akad.
+Kami nggak wajib ngabarin kalau biaya layanan berubah.
+Tarif mengikuti pasar dan dapat melonjak kapan pun.
+Pasal mana pun di sini boleh direvisi sepihak oleh kreditur.
+[safe change]
+Bunganya dikunci dari awal sampai lunas.
+Kami nggak bisa ubah kontrak tanpa tanda tangan kamu.
+Tidak akan ada biaya baru di tengah jalan.
+Angka di simulasi sama dengan angka di tagihan.
+Perubahan apa pun butuh persetujuan Anda dulu.
+Kalau tidak setuju dengan aturan baru, aturan lama tetap berlaku.
+Cicilan bulan pertama dan bulan terakhir jumlahnya sama.
+Biaya layanan tidak naik selama kontrak berjalan.
+Anda boleh ganti tanggal jatuh tempo sekali setahun.
+Ubah alamat pengiriman sebelum barang dikirim.
+Tampilan aplikasi berubah mulai versi terbaru.
+Jam buka kantor berubah selama bulan puasa.
+Harga sudah pasti dan tertulis di kontrak.
+Kreditur tidak berhak merevisi perjanjian sendirian.
+[rollover]
+Nggak dibayar? Tenang, otomatis jadi pinjaman baru.
+Utang lama kami tutup pakai utang baru atas namamu.
+Tenornya nambah sendiri tiap kali kamu lewat tanggal.
+Sisa tagihan pindah ke periode depan lengkap dengan biaya barunya.
+Diam berarti setuju pinjaman diteruskan sebulan lagi.
+Kontrak ini hidup terus sampai Anda mengirim surat berhenti.
+Setiap jatuh tempo, pinjaman didaur ulang dengan bunga segar.
+Bunga yang tertunggak ikut jadi pokok utang berikutnya.
+Perpanjangan jalan otomatis dan ongkosnya ditagih ke peminjam.
+Paylater kamu aktif lagi sendiri setelah periode habis.
+[safe rollover]
+Kontrak selesai begitu cicilan terakhir masuk.
+Kami nggak akan bikin pinjaman baru tanpa kamu minta.
+Tidak ada perpanjangan otomatis di layanan ini.
+Mau perpanjang? Harus kamu sendiri yang mengajukan.
+Sisa utang tidak dipindahkan ke pinjaman lain.
+Setelah lunas, akun ditutup dan tidak ada tagihan lagi.
+Tenornya tetap enam bulan, tidak bertambah sendiri.
+Kalau belum bisa bayar, hubungi kami untuk membahas keringanan.
+Diam tidak dianggap setuju memperpanjang pinjaman.
+Pinjaman kedua hanya bisa diajukan setelah yang pertama lunas.
+Perpanjang STNK bisa dibayar pakai cicilan juga.
+Masa berlaku kartu anggota diperpanjang setiap tahun secara gratis.
+Tunggakan bunga tidak ditambahkan ke pokok pinjaman.
+Perjanjian berakhir pada 30 Juni dan tidak diperbarui.
+[dailyPenalty]
+Telat sehari kena lima belas ribu, dua hari tiga puluh ribu.
+Makin lama nunggak makin gede, hitungannya per hari.
+Argo dendanya jalan terus sampai kamu bayar.
+Tiap hari lewat, utang bertambah nol koma tiga persen.
+Penunggak dikenai biaya harian tanpa batas atas.
+Dendanya dikali jumlah hari sejak jatuh tempo.
+Hari ini telat, besok tagihannya sudah lebih besar lagi.
+Bunga tunggakan berjalan harian di atas bunga biasa.
+Setiap 24 jam sistem menambah biaya ke cicilan yang macet.
+Sanksi dihitung dari hari pertama dan menumpuk setiap harinya.
+[safe dailyPenalty]
+Telat bayar nggak kena denda sama sekali.
+Dendanya tetap segitu, mau telat sehari atau sebulan.
+Tidak ada bunga harian untuk cicilan yang terlambat.
+Denda berhenti dihitung setelah mencapai batas di kontrak.
+Ada waktu lima hari setelah jatuh tempo tanpa biaya.
+Biaya telat cukup sekali dan tidak menumpuk.
+Kami mengirim laporan pengeluaran harian ke email Anda.
+Cek harga emas yang diperbarui setiap hari di aplikasi.
+Bunga dihitung bulanan, bukan harian.
+Tunggakan tidak bertambah selama masa keringanan.
+Bayar sebelum tanggal 5 supaya tidak telat.
+Dapat poin setiap hari dengan membuka aplikasi.
+Kalau telat, kami hanya mengirim pengingat, bukan denda.
+Denda dihapus kalau Anda melunasi minggu ini.
+[deducted]
+Pinjam sejuta, yang kamu pegang cuma delapan ratus ribu.
+Biaya admin langsung kami sunat dari uangnya.
+Dananya nggak utuh ya, udah kepotong biaya layanan.
+Sebagian pinjaman kami tahan buat biaya di depan.
+Dana bersih yang diterima adalah pokok setelah provisi.
+Uang yang ditransfer kurang dari angka di kontrak, sisanya jatah kami.
+Bunga bulan pertama sudah diambil waktu pencairan.
+Nilai kontrak lima juta, nilai yang masuk rekening empat juta tiga ratus.
+Ongkos proses tidak ditagih karena sudah dikurangkan dari pinjaman.
+Potongan awal sepuluh persen berlaku pada setiap pencairan.
+[safe deducted]
+Pinjam sejuta, terima sejuta.
+Dananya utuh, nggak kami potong sepeser pun.
+Biaya admin ditagih nanti, bukan dari uang pinjaman.
+Angka di kontrak sama persis dengan yang masuk rekening.
+Tidak ada potongan di awal pencairan.
+Provisi dibayar terpisah lewat tagihan pertama.
+Setiap pembayaran memotong sisa utang Anda.
+Diskon 20 persen langsung memotong harga di kasir.
+Kami tidak menahan sebagian dana untuk alasan apa pun.
+Limit yang disetujui bisa lebih kecil dari yang diajukan.
+Kalau uang yang masuk kurang dari kontrak, hubungi kami.
+Pajak penjualan sudah termasuk dalam harga barang.
+Bunga bulan pertama dibayar di akhir bulan, bukan di muka.
+Gaji dipotong pajak sesuai aturan pemerintah.
+[insurance]
+Tiap cicilan ada tambahan proteksi yang nggak bisa dicopot.
+Kamu otomatis ikut asuransi waktu pencet setuju.
+Premi jiwa dibebankan ke peminjam, suka atau tidak.
+Nggak ambil proteksi, nggak dapat pinjaman.
+Centang asuransinya sudah kami isikan dari awal.
+Peminjam harus memiliki polis dari rekanan kami.
+Biaya perlindungan ikut nempel di tagihan setiap bulan.
+Harga cicilan sudah dimasuki premi yang wajib dibayar.
+Kami belikan Anda asuransi dan tagihannya masuk ke pinjaman.
+Asuransi kehilangan ditambahkan ke semua transaksi paylater.
+[safe insurance]
+Asuransinya boleh nggak diambil.
+Tanpa proteksi pun pinjaman tetap kami proses.
+Tidak ada premi tersembunyi di cicilan Anda.
+Centang asuransi kosong, isi hanya kalau kamu mau.
+Kami tidak menjual asuransi bersama pinjaman ini.
+Anda bebas pakai asuransi dari perusahaan mana pun.
+Batalkan proteksi kapan saja, preminya berhenti ditagih.
+Menolak asuransi tidak memengaruhi peluang disetujui.
+Proteksi layar dijual terpisah di toko aksesori.
+Data Anda dilindungi dengan enkripsi.
+Hak konsumen dilindungi oleh undang-undang.
+Klaim asuransi diajukan ke perusahaan asuransi Anda sendiri.
+Premi hanya ditagih kalau Anda memilih produknya.
+Laptop ini punya garansi, jadi tidak perlu proteksi tambahan.
+[early]
+Lunas duluan malah kena biaya.
+Mau ditutup sekarang pun bunganya tetap full.
+Bayar sekaligus nggak bikin lebih murah.
+Keluar dari pinjaman sebelum waktunya ada dendanya.
+Bunga sampai akhir tenor tetap wajib dibayar meski lunas hari ini.
+Pelunasan di tahun pertama dikenai penalti dua kali cicilan.
+Peminjam yang selesai lebih cepat tidak mendapat potongan bunga.
+Kontrak melarang pelunasan sebelum bulan kedelapan.
+Total utang tidak menyusut walaupun Anda bayar lebih dulu.
+Siapkan biaya tambahan kalau ingin mengakhiri cicilan lebih awal.
+[safe early]
+Lunas lebih cepat gratis, malah hemat bunga.
+Bunga bulan yang belum jalan tidak perlu dibayar.
+Tidak ada penalti kalau mau ditutup sekarang.
+Bayar dobel bulan ini boleh, utangnya jadi cepat habis.
+Kamu cuma bayar sisa pokok kalau mau melunasi hari ini.
+Kami tidak mengenakan biaya pelunasan dipercepat.
+Total tagihan mengecil kalau Anda melunasi lebih awal.
+Kontrak bisa diakhiri kapan saja tanpa denda.
+Semakin cepat dilunasi, semakin sedikit bunganya.
+Surat lunas dikirim setelah pembayaran terakhir.
+Datang lebih awal supaya tidak antre di kantor cabang.
+Cek jumlah pelunasan di aplikasi sebelum membayar.
+Barang bisa diambil lebih cepat dari jadwal.
+Bunga dihitung sampai hari pelunasan saja.
+[autodebit]
+Tiap tanggal satu saldo kamu kami tarik.
+Uang cicilan kepotong sendiri dari dompet digital.
+Peminjam menyerahkan kuasa penuh untuk mendebit tabungannya.
+Rekeningmu kami sambungkan dan tagihannya jalan sendiri.
+Gaji masuk, cicilan langsung kami sedot.
+Kartu kreditmu dikenai tagihan berulang sampai lunas.
+Saldo kurang? Kami coba tarik lagi tiap jam.
+Kami boleh mengambil dana dari rekening mana saja milik peminjam.
+Izin tarik dana tidak bisa dicabut sebelum utang selesai.
+Pembayaran diambil sistem tanpa memberi tahu lebih dulu.
+[safe autodebit]
+Kami nggak bisa narik uang dari rekening kamu.
+Bayar sendiri tiap bulan, nggak ada potong otomatis.
+Autodebit mati kecuali Anda yang menyalakan.
+Anda bisa mencabut izin debit kapan saja.
+Saldo Anda aman, tidak ada penarikan tanpa persetujuan.
+Kami tidak menyimpan nomor kartu Anda.
+Cicilan dibayar manual lewat minimarket atau ATM.
+Tarik tunai di ATM bank mana pun tanpa biaya.
+Pinjaman dikirim ke rekening atas nama Anda sendiri.
+Isi saldo dompet digital minimal sepuluh ribu.
+Cek mutasi rekening untuk memastikan pembayaran berhasil.
+Gaji Anda tidak kami sentuh.
+Pengingat otomatis dikirim tiga hari sebelum tanggal bayar.
+Kami minta konfirmasi Anda sebelum setiap penarikan.
+[privateChannel]
+Kirim KTP kamu ke WA aku aja biar cepat.
+Aplikasinya nggak ada di Play Store, ambil dari link ini.
+Lanjut di Telegram ya, di sini nggak bisa bahas pencairan.
+Sebutin kode yang barusan masuk ke SMS kamu.
+Pasang file ini dulu, abaikan peringatan keamanan dari HP.
+Hubungi nomor pribadi petugas untuk mempercepat proses.
+Nomor Anda beruntung mendapat dana pinjaman, segera balas.
+Kirim PIN dan foto kartu ATM untuk pencocokan data.
+Formulir pinjaman dikirim lewat DM, bukan lewat situs.
+Agen lapangan kami melayani pengajuan dari akun Facebook pribadinya.
+[safe privateChannel]
+Kami nggak pernah nge-chat duluan nawarin pinjaman.
+Petugas kami tidak akan menanyakan PIN atau OTP Anda.
+Jangan pasang aplikasi dari link yang dikirim orang.
+Ajukan lewat aplikasi resmi, bukan lewat chat pribadi.
+Akun Telegram yang memakai nama kami itu palsu.
+Aplikasi kami ada di Play Store dengan tanda pengembang terverifikasi.
+Kode OTP hanya untuk Anda, jangan disebutkan ke siapa pun.
+Abaikan SMS pinjaman yang berisi tautan.
+Tanya lewat chat di aplikasi, dijawab jam kerja.
+Nomor resmi kami hanya 1500 123.
+Unggah KTP di aplikasi, jangan dikirim lewat WhatsApp.
+Bukti bayar dikirim ke email Anda secara otomatis.
+Cek alamat situsnya dulu sebelum memasukkan data.
+Kunjungi cabang kami kalau butuh bertemu petugas.
+[rush]
+Buruan, lima menit lagi ditutup.
+Nggak usah mikir lama, keburu diambil orang.
+Kuotanya sisa tiga, gas sekarang.
+Besok harga udah beda, ambil malam ini.
+Limitmu hangus kalau nggak diklaim sebelum tengah malam.
+Tanda tangan sekarang juga atau tawaran kami tarik.
+Baca syaratnya belakangan saja, yang penting daftar dulu.
+Kesempatan ini tidak datang dua kali.
+Timer sudah jalan, selesaikan sebelum nol.
+Penawaran khusus untuk Anda habis dalam satu jam.
+[safe rush]
+Santai aja, tawarannya nggak ke mana-mana.
+Pikirkan dulu semalam sebelum tanda tangan.
+Tidak ada batas waktu untuk memutuskan.
+Baca semua syarat, baru setuju.
+Bunga ini berlaku sepanjang tahun untuk semua peminjam.
+Kuota tidak dibatasi, ajukan kapan pun Anda siap.
+Diskusikan dengan keluarga sebelum meminjam.
+Anda bisa berubah pikiran dalam dua minggu.
+Kami tidak akan mendesak Anda untuk mengambil pinjaman.
+Promo potongan ongkir berakhir 31 Desember.
+Sesi login berakhir setelah sepuluh menit demi keamanan.
+Jangan pinjam kalau belum benar-benar perlu.
+Pencairan butuh waktu sehari, mohon bersabar.
+Batas akhir pembayaran bulan ini tanggal 20.
+[safe general]
+Bunga dua persen sebulan, tenor enam bulan.
+Total cicilan jadi Rp1.180.000.
+Uang muka sepeda motor mulai Rp1,5 juta.
+Pinjaman ini untuk modal warung.
+HP ini bisa dicicil tiga kali.
+Biaya admin lima ribu per transaksi.
+Nomor izin usaha kami bisa dicek di situs OJK.
+Alamat kantor kami di Jalan Sudirman, Jakarta.
+Terima kasih, pinjaman Anda sudah lunas.
+Unduh rincian tagihan dalam bentuk PDF.
+Peminjam membaca dan memahami isi perjanjian.
+Barang diterima dalam keadaan baik.
+Hubungi kami kalau ada kesalahan pada tagihan.
+Kursus ini bisa dibayar bulanan.
+Kamera belakangnya 64 megapiksel.
+Sisa limit Anda Rp750.000.
+Suku bunga efektif 24 persen setahun.
+Pembayaran di hari libur diproses hari berikutnya.
+Kedua pihak menandatangani perjanjian di atas materai.
+Perselisihan diselesaikan dengan musyawarah.
+Jaga kerahasiaan kata sandi Anda.
+Pilih bank tujuan pencairan.
+Baterainya tahan dua hari.
+Ongkos kirim ke luar Jawa Rp30.000.
+Pinjaman pertama maksimal Rp2 juta.

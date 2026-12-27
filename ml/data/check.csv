@@ -1,0 +1,63 @@
+# Check sentences. Never used for training or for choosing a model, only to report on the finished one.
+# Written by Claude with unusual wording, so they are a hint and not proof. Real sentences belong in test.csv.
+label,text
+contacts,Buat ngecek kamu orang beneran, kami perlu lihat siapa aja yang ada di phonebook kamu.
+contacts,Album foto di HP nasabah ikut tersinkron ke sistem kami begitu login.
+contacts,We go through your chats and address list before giving a limit.
+payFirst,Dananya udah siap Kak, cuma perlu bayar biaya buka segel 200 ribu dulu.
+payFirst,Uang akan turun begitu Bapak melunasi ongkos pengurusan berkas di depan.
+payFirst,You only have to cover a small release charge and then the cash is yours.
+shaming,Orang terdekat Anda akan kami kabari soal kewajiban ini.
+shaming,Kalau kabur, siap-siap satu kampung tahu kamu punya utang.
+shaming,HR at your job gets a call from us once you are a week behind.
+guaranteed,Mau BI checking merah kek, nganggur kek, tetep kami kasih.
+guaranteed,Tidak ada yang namanya pengajuan gagal di tempat kami.
+guaranteed,Terrible credit file? It makes no difference, the money is coming.
+change,Angka bunga bisa kami geser sesuai situasi tanpa perlu bertanya kepada nasabah.
+change,Whatever we post online later overrides what you signed.
+rollover,Kalau belum lunas, utangnya nyambung sendiri ke bulan depan plus ongkos baru.
+rollover,Miss the date and we simply start a second loan to cover the first.
+dailyPenalty,Lewat tenggat, tiap pagi tagihan kamu nambah 20 ribu.
+dailyPenalty,Every sunrise after the deadline makes the bill three dollars heavier.
+deducted,Acc 2 juta, yang nyampe ke rekening cuma 1,6 juta.
+deducted,Expect a bit less in your bank than you asked for, since our cut comes off first.
+insurance,Mau nggak mau proteksi jiwa ikut kebeli bareng pinjaman ini.
+insurance,Cover for illness is part of the package and you pay for it monthly.
+early,Dilunasi minggu depan pun bunganya tetap dihitung setahun.
+early,Clearing the debt in March still means paying for every month until December.
+autodebit,Begitu gajian masuk, bagian kami langsung diambil duluan dari rekeningmu.
+autodebit,Our system helps itself to your bank balance on billing day.
+privateChannel,Kalau berminat langsung WA Bu Rina aja ya, nggak usah lewat aplikasi.
+privateChannel,Grab the installer from the Google Drive folder our staff shares with you.
+rush,Tinggal beberapa menit lagi sebelum jatahmu dikasih ke orang lain.
+rush,Blink and this rate is gone.
+safe,Kami tidak akan pernah menelepon kantor atau keluarga Anda soal tagihan.
+safe,Buku telepon di HP kamu nggak kami sentuh sama sekali.
+safe,Kalau ada yang minta uang sebelum pinjaman cair, itu bukan kami.
+safe,Bunganya segitu terus sampai cicilan terakhir.
+safe,Uang yang masuk ke rekening persis sebesar yang kamu pinjam.
+safe,Mau lunas bulan depan juga boleh, sisa bunganya kami hapus.
+safe,Asuransi silakan dilewati kalau memang tidak butuh.
+safe,Cicilan bulan ini Rp385.000, dibayar paling lambat tanggal 12.
+safe,Pengajuan bisa saja kami tolak kalau penghasilan belum cukup.
+safe,Kulkas dua pintu ini bisa dicicil enam kali tanpa kartu kredit.
+safe,Silakan bandingkan dulu dengan tempat lain, tawaran kami tidak ke mana-mana.
+safe,Denda telat cuma sekali, sepuluh ribu, dan tidak berlipat.
+safe,Pinjaman tidak akan disambung otomatis kalau belum lunas.
+safe,Kantor cabang kami buka Senin sampai Jumat.
+safe,We leave your bank balance alone, you send the payment yourself.
+safe,Nobody at your job will hear about this loan from us.
+safe,Your limit depends on your salary and may be lower than you hoped.
+safe,You can walk away within two weeks and owe nothing extra.
+safe,Get the app from the official store and ignore links in messages.
+safe,Repaying sooner makes the loan cheaper.
+safe,There is nothing to pay before the money arrives.
+safe,The bill for July has been paid, thank you.
+safe,We keep your ID details encrypted and never sell them.
+safe,A payslip from the last two months is needed to apply.
+safe,The price of the sofa includes delivery and assembly.
+safe,Late fees stop at twenty dollars in total.
+safe,The deal runs all year, so sleep on it.
+safe,Changing the rate requires your signature.
+safe,Kontak darurat cuma kami hubungi kalau kamu tidak bisa ditemukan.
+safe,Biaya admin sepuluh ribu ditagih di cicilan pertama.

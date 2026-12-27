@@ -1,0 +1,122 @@
+# Patterns for whole messages about loans, written for this project with the help of Claude. Names, numbers and links are made up.
+# {a|b} picks one of the choices, {name} picks from the list @name, \n is a new line. One message per line.
+# [scam] wants money, data or access, or is a loan pushed through private channels. [ad] sells something real. [safe] is everything else.
+@nama = Rina | Budi | Sari | Andi | Dewi | Pak Hendra | Bu Ratna | Yusuf | Maya | Dimas
+@pt = Dana Kilat Sejahtera | Mitra Tunai Abadi | Koperasi Sumber Rejeki | Pinjam Cepat Mandiri | Karya Dana Utama | KSP Makmur Jaya | Tunai Sahabat
+@resmi = Bank Nusa Raya | Cicilin Resmi | Bank Tirta Mulia | Kredit Pintar Nusa | Bank Harapan Kita
+@hp = 0812-3344-1290 | 0857-7012-4481 | 0878.2219.0034 | 081390017725 | 0896 5521 0098 | wa.me/6285711120034
+@link = bit.ly/dana-kilat7 | s.id/cair-hariini | tinyurl.com/klaim-limit | dana-tunai88.xyz/daftar | pinjol-vip.site/apk | cutt.ly/acc-cepat
+@web = tirtamulia.example.co.id | cicilin.example.id | nusaraya.example.co.id
+@jumlah = Rp2.000.000 | Rp3.500.000 | Rp5.000.000 | Rp10.000.000 | Rp25.000.000 | 5 juta | 15 juta | 50jt
+@biaya = Rp150.000 | Rp250.000 | Rp350.000 | Rp500.000 | 200rb | 375 ribu
+@tgl = 3 | 8 | 12 | 17 | 21 | 25
+@bln = 3 | 6 | 10 | 12 | 24
+@cicil = Rp185.000 | Rp312.500 | Rp460.000 | Rp725.000 | Rp1.120.000
+
+[scam]
+{Selamat pagi|Assalamualaikum|Halo} {Bapak/Ibu|Kak}, saya {nama} dari {pt}. Pengajuan pinjaman {jumlah} atas nama Anda sudah {disetujui|di-acc}.\nSebelum dana kami kirim, mohon {transfer|setor} biaya {administrasi|materai dan asuransi} sebesar {biaya} ke rekening bendahara kami. Uang ini {akan dikembalikan|bersifat jaminan} bersama pencairan. Bukti transfer dikirim ke {hp}.
+Butuh dana cepat? {pt} siap bantu! Cukup {KTP|foto KTP dan nomor rekening}, tanpa {jaminan|survei}, tanpa BI checking, {pasti cair|100% acc} dalam {5|10|15} menit. Minat hubungi WA {hp}.
+KAMI DARI {pt} MENAWARKAN PINJAMAN {jumlah} S/D 500JT, BUNGA {1|2}%, PROSES 1 HARI CAIR, TANPA AGUNAN. HUB {nama}: {hp}
+Info resmi: nomor Anda {terpilih|terdaftar} sebagai penerima dana {bantuan|pinjaman tanpa bunga} {jumlah}. Klik {link} dan isi {nama, NIK, serta nomor rekening|data KTP dan PIN ATM} sebelum {malam ini|pukul 24.00}. {Abaikan jika tidak berminat|Kesempatan tidak diulang}.
+Mohon maaf {Bapak/Ibu|Kak}, dana {jumlah} {tertahan|dibekukan} di sistem karena nomor rekening salah satu angka. Untuk {membuka blokir|perbaikan data} wajib membayar {biaya}. Jika tidak diselesaikan hari ini, {Anda dianggap melanggar kontrak dan denda dihitung harian|kasusnya kami teruskan ke pihak berwajib}. Setelah bayar kirim bukti ke {hp}, dana langsung masuk 5 menit.
+Pemberitahuan terakhir untuk {nama}. Utang Anda di aplikasi {pt} sudah lewat {3|5|9} hari. Kalau sampai {jam 3 sore|besok pagi} belum dibayar, {foto KTP dan data Anda kami sebar|semua kontak di HP Anda kami hubungi satu per satu} supaya {keluarga dan kantor tahu|Anda malu}. Jangan coba-coba {kabur|ganti nomor}, kami sudah pegang semua datanya.
+Hai Kak, aplikasi pinjaman kami {belum tersedia di Play Store|sedang pindah server}, jadi silakan pasang lewat {link}. Kalau muncul peringatan {berbahaya|sumber tidak dikenal} pilih tetap instal, lalu {izinkan semua akses termasuk kontak, SMS, dan galeri|aktifkan semua izin}. Setelah itu limit {jumlah} langsung {keluar|aktif}.
+Yth nasabah {resmi}, limit pinjaman Anda {naik|bertambah} jadi {jumlah}. Agar aktif, sebutkan kode OTP yang baru saja masuk ke petugas kami {nama} di {hp}. {Kode berlaku 3 menit|Jangan beri tahu orang lain selain petugas kami}.
+Kami petugas {pajak|OJK|Bank Indonesia} memberitahukan bahwa pinjaman online Anda bisa {dihapus|diputihkan}. Biaya {pemutihan|pengurusan} hanya {biaya}, dibayar di depan ke rekening {koordinator|petugas} {nama}. Kirim KTP, KK, dan daftar utang ke {hp} hari ini, kuota {terbatas|tinggal 7 orang}.
+Tadi dana {jumlah} {salah transfer|masuk} ke rekening Anda dari {pt}. Mohon segera {kembalikan|transfer balik} ke rekening atas nama {nama}, kalau tidak dianggap pinjaman dengan bunga {2|4}% per hari dan kami tagih ke {keluarga|kantor} Anda.
+Bosku, galbay di mana-mana? {Santai|Tenang}, di sini tetep cair {jumlah}. Nggak perlu slip gaji, nggak dicek SLIK. Syaratnya cuma isi saldo e-wallet {biaya} sebagai {bukti keaktifan|tanda serius}, terus chat {hp}. Banyak yang udah cair hari ini, {jangan sampai ketinggalan|buruan bos}!
+Surat Persetujuan Pinjaman {pt}\nNama: {nama}\nPlafon: {jumlah}\nTenor: {bln} bulan\nStatus: DISETUJUI, MENUNGGU BIAYA {AKTIVASI|PROVISI}\nPeminjam diminta mengirim {biaya} ke rekening pribadi manajer kami paling lambat {hari ini|2 jam sejak surat ini diterima}. Izin OJK {terlampir|sedang diperpanjang}. Pencairan tidak dapat dilakukan sebelum biaya diterima.
+Selamat! Akun Anda dapat {limit|kredit} {jumlah} tanpa verifikasi. Login di {link} pakai {nomor HP dan PIN m-banking|user ID dan password mobile banking} Anda untuk pencairan otomatis. Promo {hari ini saja|berakhir 30 menit lagi}.
+Halo, saya {nama}, {agen lapangan|marketing} {pt}. Saya lihat Kakak lagi butuh modal usaha ya? Bisa saya bantu {jumlah} tanpa ribet. Prosesnya lewat {chat ini|Telegram} saja, nggak usah ke kantor. Kirim foto KTP, selfie pegang KTP, dan {foto kartu ATM depan belakang|buku tabungan}. Nanti ada biaya {asuransi|kerahasiaan data} {biaya}, dibayar dulu, habis itu 10 menit cair.
+Dengan memasang aplikasi ini pengguna menyetujui hal berikut. Kami membaca kontak, SMS, dan galeri. Pinjaman {jumlah} dicairkan setelah dipotong {30|40} persen. Tenor {7|14} hari dan diperpanjang otomatis dengan biaya {biaya}. Jika terlambat, kami berhak {memberi tahu semua kontak|menyebarkan foto peminjam}. Bunga {1|2|3}% per hari tanpa batas. Pengaduan melalui WA {hp}.
+Mama, ini {nama}, HP ku rusak jadi pakai nomor teman. Aku butuh {biaya} sekarang buat {bayar pinjaman|cicilan}, nanti sore aku ganti. Transfer ke rekening ini dulu ya, {jangan telepon dulu lagi rapat|penting banget}.
+Kode pencairan pinjaman Anda sudah terbit: {A7K-2291|DN-88120}. Untuk melihat kode lengkap bayar {pajak pinjaman|PPN pencairan} {biaya} melalui {pulsa|e-wallet} ke {hp}. Direktur {pt}, {nama}.
+Investasi sekaligus pinjaman! Setor {biaya} hari ini, besok dapat dana {jumlah} tanpa cicilan. Sudah {terdaftar|berizin} OJK, {aman 100%|garansi uang kembali}. Ajak 3 teman, bonus langsung cair. Gabung grup: {link}
+{Kak|Bun}, maaf mengganggu. Data Kakak dipakai orang untuk meminjam {jumlah} di {pt}. Biar tidak ditagih, saya bantu {pembatalan|penghapusan data}. Tolong kirimkan {kode SMS yang masuk|foto KTP dan OTP} sekarang ya, {sebelum sistem mengunci|waktunya cuma 5 menit}.
+Pinjaman {jumlah} untuk pemilik nomor ini SUDAH SIAP. Tidak perlu mengajukan lagi. Balas YA#{nama}#rekening atau hubungi {hp}. Bunga 0%, {tanpa syarat|tanpa ditanya}. Penawaran hangus {malam ini|dalam 2 jam}.
+Terima kasih sudah menunggu. Berkas Bapak sudah di meja pimpinan dan tinggal satu tahap lagi. Kemarin biaya {admin|notaris} sudah kami terima, tetapi hari ini ada tambahan {biaya} untuk {sertifikat pencairan|validasi rekening}. Ini benar-benar pembayaran terakhir. Setelah itu dana {jumlah} pasti masuk sebelum {magrib|jam 5}. Kalau dibatalkan, uang yang sudah dibayar tidak kembali.
+Program KUR online {2025|2026} lewat admin {nama}. Tidak perlu datang ke bank, cukup isi data di {link}. Limit sampai {jumlah}, langsung cair ke e-wallet setelah {top up|deposit} {biaya}. {Resmi dan aman|Amanah, sudah ribuan yang cair}.
+{Maaf mengganggu waktunya|Mohon izin}, kami dari {pt} {melayani|membuka} pinjaman {online|berbasis online} {jumlah} sampai 500 juta, bunga {2|3|4}% per tahun, {tanpa survei|tanpa jaminan}. Yang {berminat|serius} WA {hp}.
+{pt} membuka pinjaman dana tanpa jaminan dan tanpa {deposit|biaya admin}, bunga {1|2|3}% setahun, cair hari ini juga. Info {nama} {hp}
+Uangnya {kirim|transfer} ke rekening {ini saja|yang baru ini} ya, {BRI|BCA|Mandiri|BNI} {5512-0098-7731|3320178845|1440092817733} a/n {nama}. {Rekening yang lama sudah tidak aktif|Kalau sudah ditransfer SMS saja}.
+Ini nomor rekeningnya: {BRI|BCA|Mandiri|BNI} {7712009841|5512-0098-7731|0098123377} atas nama {nama}. {Ditunggu hari ini|Tolong segera ditransfer|Yang kemarin jangan dipakai lagi}.
+{Selamat|INFO RESMI}! Nomor WhatsApp Anda mendapat hadiah {cek tunai|mobil|uang} {Rp75.000.000|Rp100jt|Rp50 juta} dari {undian akhir tahun|program poin}. PIN hadiah {7K21P|88DF3}. Klaim di {link}
+Pelanggan terhormat, nomor Anda jadi pemenang {ke-2|ketiga} program isi ulang dan berhak atas {Rp25.000.000|sepeda motor}. Hubungi {nama} di {hp} untuk {pengambilan hadiah|pajak pemenang}. {Rahasiakan PIN ini|Jangan sampai hangus}.
+Tolong {belikan|isikan} pulsa {25 ribu|50rb|100 ribu} ke nomor ini dulu, {nomor lama hilang|HP bapak rusak}. {Penting sekali|Nanti diganti}, jangan telepon dulu.
+{Ma|Pa|Dek}, isikan pulsa {20rb|50rb} ke {hp} sekarang, {ini penting|aku lagi di kantor polisi}. Nanti aku jelaskan di rumah.
+Assalamualaikum, saya {nama} yang kemarin {melihat|menanyakan} {rumah|tanah|mobil} yang dijual. Soal harga langsung saja bicara dengan {suami|bos} saya di {hp}, {uangnya sudah siap|beliau yang pegang dana}.
+Nasabah {resmi}, mulai besok biaya transaksi berubah jadi Rp150.000 per bulan. Kalau tidak setuju, isi formulir di {link} dengan {nomor kartu dan PIN|user ID dan password}. Tidak mengisi berarti {setuju|dikenai biaya}.
+Akun {e-wallet|mobile banking} Anda {diblokir|dibatasi} karena {aktivitas mencurigakan|data belum diperbarui}. {Buka blokir|Perbarui data} di {link} dalam {2|24} jam atau saldo hangus.
+Kurir {nama} tidak menemukan alamat Anda. Lihat foto paket di file {resi.apk|Lihat-Paket.apk} yang kami kirim, lalu {pasang|buka} dan izinkan semua akses SMS.
+Lowongan kerja paruh waktu: cukup {like video|beri ulasan toko}, komisi {50rb|200 ribu} per tugas. {Deposit|Isi saldo} {biaya} dulu supaya tugas berikutnya terbuka dan komisi bisa ditarik. Chat {nama} {hp}
+Bantuan sosial {jumlah} atas nama Anda belum diambil. Daftar ulang di {link}, isi NIK, nama ibu kandung, dan {nomor kartu ATM|PIN ATM}. Batas waktu {hari ini|besok siang}.
+Ini nota dinas dari {bagian kredit|kantor pusat} {pt}: pinjaman {jumlah} ditahan karena skor kurang. Tambah {deposit|setoran} {biaya} supaya skor naik, nanti semua uangnya cair bersamaan.
+Data pinjaman Kakak sudah masuk. Supaya rekening penerima {valid|terbaca sistem}, silakan ke ATM sekarang, saya pandu lewat telepon {memasukkan kode|menekan menu transfer}. {Nama saya|Dengan} {nama}, {hp}.
+
+[ad]
+Pinjaman tunai {resmi} mulai {jumlah}, bunga {1,1|1,5}% per bulan, tenor sampai {bln} bulan. Ajukan di aplikasi resmi atau cabang terdekat. {resmi} berizin dan diawasi OJK. Syarat dan ketentuan berlaku.
+Promo {akhir tahun|gajian}! Cicil {laptop|HP|kulkas} 0% selama {bln} bulan pakai {resmi}. Cicilan mulai {cicil} per bulan, tanpa uang muka. Berlaku sampai {tgl} Desember di toko rekanan. Cek simulasi di {web}.
+Kini hadir motor matic terbaru, uang muka mulai Rp1,5 juta, angsuran {cicil} x {bln} bulan. Kunjungi dealer kami di Jalan Merdeka 12. Persetujuan mengikuti hasil survei dari perusahaan pembiayaan.
+Diskon {20|30|50}% untuk belanja minimal {biaya} hari ini. Pakai kode HEMAT{tgl} di halaman pembayaran. Gratis ongkir se-Jawa.
+Paket internet 30GB cuma Rp60.000 untuk 30 hari. Aktifkan di aplikasi atau tekan *123#. Berhenti langganan kapan saja.
+Butuh modal usaha? Ajukan KUR di kantor cabang {resmi} dengan membawa KTP, NPWP, dan surat keterangan usaha. Petugas akan menilai usaha Anda. Proses sekitar {7|14} hari kerja dan tidak dipungut biaya.
+Buka tabungan di {resmi} dan dapat {payung cantik|cashback Rp25.000}. Setoran awal Rp50.000, tanpa biaya bulanan. Info lengkap di {web} atau telepon 1500 123.
+Ruko dijual cepat, dua lantai, dekat pasar, {surat lengkap|SHM}. Bisa KPR lewat bank pilihan Anda. Lihat lokasi setiap Sabtu dan Minggu pukul 09.00 sampai 15.00.
+Main {poker|slot|togel} online di {link}, bonus member baru {20|50}%, deposit mulai 10rb. Daftar sekarang.
+Tukarkan SMS ini di {gerai kopi|toko roti|bioskop} terdekat dan dapatkan {beli 1 gratis 1|diskon 25%}. Berlaku sampai tanggal {tgl}. Berhenti langganan balas STOP.
+Kuota bonus Anda habis. Beli paket {harian 1GB Rp5.000|mingguan 5GB Rp25.000} di *123# atau di aplikasi.
+Jual {HP|laptop} bekas mulus, harga {jumlah}, lokasi {Bekasi|Sleman|Malang}. Bisa COD dan cek barang dulu. WA {hp}
+Cicilan motor ringan, uang muka mulai Rp500.000, syarat KTP dan KK, survei di rumah. Datang ke dealer Jalan Merdeka 12 atau telepon {nama} {hp}.
+
+[safe]
+Yth. Bapak/Ibu {nama}, cicilan ke-{bln} sebesar {cicil} akan jatuh tempo pada tanggal {tgl}. Silakan bayar lewat aplikasi, ATM, atau minimarket. Abaikan pesan ini jika sudah membayar. {resmi}
+Pembayaran cicilan {cicil} telah kami terima pada tanggal {tgl}. Sisa pinjaman Anda dapat dilihat di aplikasi {resmi}. Terima kasih.
+Pinjaman Anda sebesar {jumlah} sudah kami kirim ke rekening atas nama Anda. Jadwal cicilan: {bln} kali {cicil}, mulai bulan depan tanggal {tgl}. Tidak ada biaya yang perlu dibayar sebelum cicilan pertama. Salinan kontrak ada di email Anda.
+Mohon maaf, pengajuan pinjaman Anda belum dapat kami setujui setelah kami memeriksa {riwayat kredit|penghasilan} Anda. Anda bisa mengajukan lagi setelah {3|6} bulan. Tidak ada biaya untuk pengajuan ini.
+WASPADA PENIPUAN! {resmi} tidak pernah meminta transfer biaya apa pun sebelum pinjaman cair, tidak menawarkan pinjaman lewat WhatsApp, dan tidak meminta OTP atau PIN. Jika menerima pesan seperti itu, jangan dibalas dan laporkan ke 1500 123 atau OJK 157.
+Tips aman meminjam online: cek izin pemberi pinjaman di situs OJK, tolak aplikasi yang meminta akses kontak dan galeri, jangan bayar biaya di muka, dan hitung total yang harus dikembalikan sebelum setuju.
+Kode OTP Anda {482913|770254|193066}. JANGAN berikan kode ini kepada siapa pun, termasuk pihak yang mengaku dari {resmi}. Berlaku 5 menit.
+Perjanjian Pinjaman\n1. Pemberi pinjaman memberikan {jumlah} kepada peminjam. Dana diterima utuh.\n2. Bunga {1|1,5|2}% per bulan dan tidak berubah sampai lunas.\n3. Pinjaman dibayar dalam {bln} cicilan, masing-masing {cicil}, setiap tanggal {tgl}.\n4. Keterlambatan dikenai denda satu kali Rp25.000.\n5. Peminjam boleh melunasi lebih awal tanpa penalti.\n6. Data peminjam hanya dipakai untuk memproses pinjaman ini.
+Ma, uang kos bulan ini {biaya} ya, jatuh temponya tanggal {tgl}. Kalau sudah ditransfer kabarin aku. Aku sudah makan kok, minggu depan pulang.
+{nama}, kemarin aku pinjam uangmu {biaya} kan? Aku balikin Jumat habis gajian ya, makasih banyak udah bantu.
+Rapat koperasi RW diadakan {Sabtu|Minggu} pukul 19.30 di balai warga. Agenda: laporan simpan pinjam, pembagian SHU, dan pemilihan pengurus. Anggota yang ingin meminjam bisa mengisi formulir dan menyerahkannya ke bendahara saat rapat.
+Paket Anda sedang diantar oleh kurir {nama}. Pembayaran di tempat sebesar {biaya}. Mohon siapkan uang pas. Lacak kiriman di aplikasi resmi.
+Rincian tagihan paylater bulan ini: belanja {cicil}, biaya layanan Rp5.000, total dibayar sebelum tanggal {tgl}. Tidak ada denda. Mau bayar sekaligus? Pilih lunasi semua di aplikasi, bunga bulan berikutnya tidak ditagih.
+Halo Kak {nama}, terima kasih sudah menghubungi layanan pelanggan. Soal pertanyaan Kakak, pelunasan dipercepat bisa dilakukan kapan saja lewat menu Pinjaman Saya. Sisa pokoknya {jumlah}. Kami tidak mengenakan penalti. Ada lagi yang bisa kami bantu?
+Syarat pengajuan kredit: WNI berusia 21 sampai 55 tahun, bekerja minimal satu tahun, melampirkan KTP, NPWP, dan slip gaji {tiga|dua} bulan terakhir. Petugas akan menghubungi pemohon dari nomor resmi 1500 123. Keputusan diberikan paling lama {7|10} hari kerja.
+Ketentuan denda: keterlambatan dikenai {0,1|0,2|0,3}% per hari dari sisa pokok dan total seluruh biaya tidak akan melebihi jumlah pinjaman. Bunga dan biaya dijelaskan sebelum Anda menandatangani kontrak. Asuransi jiwa kredit wajib diambil dan preminya masuk ke cicilan. Pelunasan dini dikenai biaya {2|3}% dari sisa pokok.
+Terima kasih telah berbelanja di toko kami. Total {cicil} dibayar dengan paylater, tenor {bln} bulan. Barang dapat ditukar dalam 7 hari dengan membawa struk ini.
+Kepada seluruh karyawan, gaji bulan ini masuk tanggal {tgl}. Potongan koperasi bagi yang punya pinjaman sebesar {cicil} seperti biasa. Kalau ada selisih, hubungi {nama} di bagian keuangan.
+Adik-adik mahasiswa, pembayaran UKT dapat dicicil {3|4} kali. Ajukan permohonan ke bagian keuangan kampus paling lambat tanggal {tgl} dengan melampirkan surat orang tua. Tidak ada bunga untuk cicilan ini.
+Aku baca berita, banyak pinjol ilegal yang {neror kontak korban|minta uang duluan terus kabur}. Katanya {temennya {nama}|tetanggaku} juga kena. Kalau butuh pinjaman mending ke bank atau koperasi yang jelas aja.
+Kontrak pembiayaan ini mencakup cicilan {bln} kali {cicil}. Saldo rekening Anda akan didebit otomatis setiap tanggal {tgl} sesuai persetujuan Anda, dan Anda dapat menghentikannya di menu pengaturan. Bunga dapat berubah setelah tahun pertama dengan pemberitahuan 30 hari sebelumnya. Pertanyaan disampaikan ke kantor cabang atau 1500 123.
+Tagihan listrik bulan ini {cicil}, batas bayar tanggal 20. Pembayaran bisa lewat bank, minimarket, atau aplikasi. Hemat listrik mulai dari rumah.
+Ini rekeningku buat patungan kado {nama} ya, BCA 3320178845. Seorang 50rb, siapa yang sudah kasih centang di grup.
+Transferannya sudah masuk {nama}, makasih ya. Barangnya aku kirim besok pagi, nanti resinya aku foto.
+Aku sudah di depan, {kamu di mana|jadi ketemu di mana}? HP ku mau mati, telepon ke nomor {nama} saja ya.
+Isi ulang pulsa Rp{25.000|50.000} ke nomor Anda berhasil. Sisa saldo Rp{61.200|88.450}, masa aktif sampai tanggal {tgl}. Terima kasih.
+Dana masuk {jumlah} ke rekening ***{221|908} tanggal {tgl} dari {nama}. Jika bukan transaksi Anda, hubungi 1500 123.
+Bu {nama}, besok jadi ambil pesanan kuenya? Totalnya {biaya}, boleh dibayar waktu ambil.
+Pak, angsuran motornya sudah saya bayar di kantor tadi siang. Kuitansinya saya simpan di laci.
+Kakak yang kemarin ajukan pinjaman koperasi, rapat keputusannya {Sabtu|Senin} ya. Kalau disetujui, uangnya diambil di kantor dan tidak ada potongan.
+
+# A second word names the risk that the whole message holds, or "safe": these messages also teach the task "clause".
+[ad privateChannel]
+Dana tunai jaminan BPKB {mobil|motor|mobil dan truk}, bunga mulai {0,8|0,9|1,1}%, proses {cepat|1 hari}, bisa take over. Hubungi {nama} {hp}.
+Info KTA sampai {200|250|300} juta, bunga {0,99|1,19|1,29}%, syarat KTP dan kartu kredit. {Minat|Berminat} hubungi {nama} di {hp} (telepon atau WA).
+Jasa penutupan kartu kredit dan KTA, {diskon pelunasan 30 sampai 50%|cicil semampunya}, {legal|dibantu secara hukum}. Konsultasi dengan {nama} {hp}.
+Gadai {sertifikat rumah|BPKB mobil} tanpa {BI checking|ribet}, leasing resmi, wilayah {Jabodetabek|seluruh Indonesia}. WA {nama} {hp}
+Selamat siang {Bapak/Ibu|Bpk/Ibu {nama}}, saya {nama} mau menawarkan pinjaman tanpa agunan sampai {jumlah}. Kalau ada minat balas SMS ini ya.
+{Butuh dana cepat|Modal usaha kurang}? {Agunkan|Jaminkan} surat kendaraan Anda, cicilan ringan, {data dijemput|prosesnya dibantu sampai cair}. {nama}, {hp}
+Pinjaman dana untuk pemegang kartu kredit, {bebas provisi|tanpa biaya admin}, {3|5} hari cair. Hubungi {nama} {hp} atau pin BB 5A21{CC|F0}.
+Mau limit {jumlah} tanpa ke bank? Prosesnya lewat WA saja dengan {nama}, {hp}.
+
+[scam privateChannel]
+Pinjaman {online|pribadi} {jumlah}, bunga {1|2}% setahun, tanpa jaminan, tanpa survei, langsung cair. Chat {nama} di {hp}.
+Dana hibah dan pinjaman lunak {jumlah} khusus pemilik nomor ini. Hubungi {nama} lewat WhatsApp {hp} hari ini.
+
+[ad safe]
+Ajukan KTA {resmi} di cabang terdekat atau telepon 1500 123. Bunga mulai {0,88|1,1}% per bulan. Berizin dan diawasi OJK.
+Promo kredit kendaraan {resmi} sampai tanggal {tgl}. Simulasi angsuran ada di {web} dan pengajuan dilakukan di dealer resmi.
+Pinjaman pendidikan {resmi} dengan bunga {0,5|0,8}% per bulan. Buka menu Pinjaman di aplikasi resmi untuk melihat semua biaya.
+Gadai emas di kantor {resmi}, ditaksir langsung di depan Anda. Buka Senin sampai Jumat pukul 08.00 sampai 15.00.

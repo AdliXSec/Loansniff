@@ -1,0 +1,257 @@
+# Sentence patterns for longer training sentences, written for this project with the help of Claude. Not copied from any lender.
+# {a|b} picks one of the choices, {name} picks from the list @name.
+# A line with + is a statement and may get an @open before it and an @end after it. A line with - is used as it is.
+# [safe contacts] holds harmless sentences that look like the risk "contacts".
+# Line n of a section says the same as line n of that section in patterns_en.txt. Keep it that way: training relies on it.
+@open = Perlu kami sampaikan bahwa | Sesuai pasal {pasal} perjanjian pinjaman, | Berdasarkan syarat dan ketentuan layanan, | Dengan melanjutkan pengajuan, Anda memahami bahwa | Untuk diketahui oleh seluruh peminjam, | Halo Kak, kami informasikan bahwa | Sebagai bagian dari perjanjian ini, | Mohon dibaca dengan saksama,
+@end = , sebagaimana tertulis pada pasal {pasal} perjanjian ini | , dan ketentuan ini berlaku untuk semua produk pinjaman kami | , sesuai dengan syarat yang tampil saat pendaftaran | (lihat halaman {pasal}) | , dan hal ini juga dijelaskan di halaman bantuan aplikasi
+@pasal = 2 | 3 | 4 | 6 | 7 | 9 | 11 | 12
+@kami = kami | perusahaan | pemberi pinjaman | penyelenggara
+@anda = Anda | peminjam | nasabah | pengguna
+@rp = Rp100.000 | Rp150.000 | Rp250.000 | Rp300.000 | Rp500.000 | Rp750.000
+@kecil = Rp5.000 | Rp10.000 | Rp15.000 | Rp25.000 | Rp35.000 | Rp50.000
+@pinjam = Rp1.000.000 | Rp1.500.000 | Rp2.000.000 | Rp3.000.000 | Rp5.000.000 | Rp8.000.000
+@persen = 1% | 2% | 3% | 5% | 8% | 10%
+@hari = 2 | 3 | 5 | 7 | 10 | 14
+@bulan = 3 | 6 | 9 | 12
+@tgl = 1 | 5 | 10 | 15 | 20 | 25 | 28
+
+[contacts]
++ {kami} akan {membaca|menyalin|mengumpulkan|menyimpan} {daftar kontak|buku telepon|nomor semua kenalan} di ponsel {anda} untuk {menilai kelayakan kredit|keperluan verifikasi|menentukan limit pinjaman}
++ aplikasi {memerlukan|meminta|membutuhkan} izin membuka {galeri foto|pesan SMS|riwayat panggilan} dan {kontak|penyimpanan ponsel}, dan pengajuan {tidak bisa dilanjutkan|akan ditolak|dianggap batal} jika izin itu dimatikan
++ {anda} menyetujui bahwa {foto, video, dan file|kontak dan isi SMS|riwayat panggilan dan lokasi file} yang tersimpan di {perangkat|ponsel|gawai} dapat {diperiksa|diunduh|disalin ke server} oleh {kami} selama pinjaman {berjalan|belum lunas}
+- supaya limit {naik|cepat keluar|disetujui}, {aktifkan|nyalakan|berikan} dulu semua izin di HP kamu, termasuk {kontak dan galeri|SMS dan kontak|galeri dan riwayat telepon}, lalu {buka ulang aplikasinya|tekan lanjut}
++ sistem {kami|otomatis kami} akan {memantau|membaca} SMS {dari bank|yang masuk|transaksi} di ponsel {anda} {setiap hari|secara berkala|selama 24 jam} untuk mengetahui {pemasukan|kondisi keuangan|pinjaman di aplikasi lain}
++ data yang diambil dari ponsel mencakup {nama dan nomor semua kontak|daftar aplikasi dan isi galeri|nomor keluarga dan teman}, {alamat email|riwayat panggilan}, serta {foto|pesan masuk}, dan semuanya disimpan di server {kami}
++ sebagai {jaminan|pengaman} pinjaman tanpa agunan, {kami} menyimpan salinan {buku alamat|daftar kontak|nomor-nomor} yang ada di {HP|ponsel|kartu SIM} {anda} sampai {utang lunas|cicilan terakhir dibayar}
++ dengan {menekan tombol setuju|memasang aplikasi ini|membuat akun}, {anda} memberi {kami} akses penuh ke {kontak, kamera, dan penyimpanan|seluruh isi memori ponsel|kontak, SMS, dan galeri} tanpa {perlu izin tambahan|batas waktu}
+
+[safe contacts]
++ {kami} tidak {membaca|menyalin|mengumpulkan|menyimpan} {daftar kontak|buku telepon|nomor kenalan} di ponsel {anda}, baik untuk {menilai kelayakan kredit|keperluan verifikasi|penagihan} maupun untuk alasan lain
++ aplikasi hanya {memerlukan|meminta|memakai} izin kamera, mikrofon, dan lokasi, sedangkan {galeri foto|pesan SMS|kontak dan riwayat panggilan} {tidak pernah dibuka|tidak kami sentuh|tetap tertutup bagi kami}
+- jika ada aplikasi pinjaman yang meminta izin {membuka kontak|membaca SMS|melihat galeri}, {tolak izinnya|jangan dilanjutkan} dan laporkan ke {OJK di nomor 157|Satgas PASTI|layanan konsumen OJK}
++ izin kamera hanya dipakai untuk {memotret KTP|mengambil swafoto} saat {pendaftaran|verifikasi}, dan {foto lain di ponsel|isi galeri} {anda} tidak {ikut diambil|kami lihat|kami simpan}
++ {anda} dapat {mengubah|memperbarui} nomor telepon dan {alamat email|kontak yang bisa dihubungi} lewat menu {profil|akun saya|pengaturan} dengan memasukkan {kata sandi|kode verifikasi} terlebih dahulu
+
+[payFirst]
++ dana pinjaman {baru akan|akan} {dikirim|ditransfer|dicairkan} setelah {anda} {membayar|melunasi|mentransfer} {biaya administrasi|uang jaminan|biaya materai|pajak pencairan} sebesar {rp} ke rekening {petugas|admin|bendahara} kami
+- pinjaman Kakak sebesar {pinjam} sudah {disetujui|di-acc}, tinggal {kirim|transfer|setor} {rp} untuk {biaya aktivasi|biaya notaris|membuka blokir rekening}, lalu uangnya {langsung cair|masuk dalam 5 menit}
++ karena nomor rekening yang diisi {salah|tidak cocok}, dana {pinjam} {tertahan|dibekukan} dan {anda} harus {membayar|mengirim} biaya perbaikan data {rp} {sebelum pencairan|agar dana bisa keluar}
++ calon peminjam wajib {menyetor|membayar} {persen} dari jumlah pinjaman sebagai {bukti keseriusan|deposit|tanda jadi} sebelum {uang diterima|dana dilepas|pengajuan diproses}
+- mohon {selesaikan|lunasi} pembayaran {biaya verifikasi|biaya proses|biaya legalisir} {rp} {hari ini|siang ini}, karena dana {pinjam} milik Bapak/Ibu {sudah siap|sudah di sistem} dan hanya menunggu {bukti transfer|pembayaran tersebut}
++ {cicilan pertama|angsuran bulan pertama} harus {dibayar|disetor} {anda} di awal, dan setelah {bukti transfer|pembayaran} kami terima barulah pinjaman {pinjam} {diberikan|dikirim ke rekening}
++ uang {jaminan|deposit} {rp} akan {dikembalikan|digabungkan} bersama dana pinjaman, sehingga {anda} {tidak perlu khawatir|tidak rugi} saat {mentransfernya lebih dulu|membayarnya di muka}
+- saldo dompet digital kamu minimal harus {rp} dulu, jadi {isi|top up} sekarang dan {kirim tangkapan layarnya|kirim ke nomor kami}, setelah itu {kode pencairan|pinjamannya} kami {berikan|proses}
+
+[safe payFirst]
++ {anda} tidak perlu membayar {biaya administrasi|uang jaminan|biaya materai|biaya apa pun} sebelum dana pinjaman {pinjam} {dikirim|ditransfer|masuk} ke rekening
+- hati-hati jika ada {petugas|orang} yang mengatasnamakan kami dan meminta {transfer|kiriman uang} {rp} sebelum pinjaman cair, karena itu {penipuan|bukan prosedur kami}
++ {cicilan pertama|angsuran pertama} baru {dibayar|ditagih} {satu bulan|30 hari} setelah dana {pinjam} {diterima|masuk ke rekening} {anda}
++ setelah kontrak {ditandatangani|disetujui}, dana {dikirim|ditransfer} ke rekening {anda} dalam {hari} hari kerja tanpa {pembayaran|setoran|deposit} apa pun di awal
++ biaya {administrasi|layanan} sebesar {kecil} baru {ditagihkan|dibayar} bersama cicilan pertama, yaitu {sesudah|setelah} {anda} menerima uang pinjaman secara penuh
+
+[shaming]
++ apabila cicilan {menunggak|terlambat} lebih dari {hari} hari, {kami} akan {menghubungi|memberi tahu} {keluarga|teman|atasan|rekan kerja} {anda} mengenai {utang|tunggakan} tersebut
++ {kami} berhak {menyebarkan|mempublikasikan|menampilkan} {foto|nama dan foto|data diri} {anda} di {media sosial|grup WhatsApp|situs kami} jika pinjaman {tidak dilunasi|gagal dibayar}
++ petugas penagihan {dapat|boleh|akan} mendatangi {kantor|rumah orang tua|tempat kerja} {anda} dan {membicarakan|menyampaikan} tunggakan kepada {pimpinan|keluarga|orang yang ada di sana}
++ semua {nomor|orang} yang {tercantum sebagai kontak darurat|ada di daftar kontak} akan {ditagih|diminta ikut membayar|dikirimi pesan tentang utang ini} bila {anda} {tidak merespons|gagal bayar|tidak bisa dihubungi}
+- kalau sampai {besok|jam 5 sore|hari ini} belum dibayar, {foto KTP kamu|data kamu} kami {sebar|kirim} ke {semua teman kamu|keluarga dan kantor kamu|tetangga kamu} biar {mereka tahu|kamu malu}
++ {anda} setuju informasi {gagal bayar|keterlambatan} dibagikan kepada {pasangan, orang tua, dan saudara|pihak sekolah atau kampus|tetangga dan ketua RT} agar {kewajiban segera diselesaikan|ada yang ikut membantu melunasi}
++ nama {anda} yang menunggak akan {diumumkan|dicantumkan} dalam daftar {penunggak|peminjam bermasalah} yang dapat {dilihat semua orang|dibaca publik} sampai {tagihan lunas|seluruh denda dibayar}
++ untuk menagih pinjaman yang lewat {hari} hari, {kami} dapat {menelepon|mengirim pesan kepada} {bos|rekan satu kantor|kerabat} {anda} {setiap hari|beberapa kali sehari} sampai ada pembayaran
+
+[safe shaming]
++ apabila cicilan {menunggak|terlambat} lebih dari {hari} hari, {kami} hanya menghubungi {anda} sendiri dan tidak {memberi tahu|melibatkan} {keluarga|teman|atasan|rekan kerja}
++ {kami} dilarang {menyebarkan|mempublikasikan|menampilkan} {foto|data diri|informasi utang} {anda} di {media sosial|grup WhatsApp|tempat umum}, sekalipun pinjaman {belum dilunasi|gagal dibayar}
++ petugas penagihan wajib {membawa kartu identitas|menunjukkan surat tugas}, bersikap sopan, dan hanya {berbicara|berkomunikasi} dengan {anda} pada pukul 08.00 sampai 20.00
++ kontak darurat hanya dihubungi untuk {memastikan keberadaan|mengetahui alamat terbaru} {anda}, bukan untuk {menagih|membayar} utang, dan {isi pinjaman|jumlah tagihan} tidak akan {disebutkan|diceritakan}
++ keterlambatan lebih dari {hari} hari akan {dicatat|dilaporkan} di {SLIK OJK|pusat data kredit} sesuai aturan, sehingga {anda} mungkin lebih sulit {mendapat pinjaman|mengajukan kredit} di bank
+
+[guaranteed]
++ semua pengajuan {pasti|dijamin} {disetujui|lolos|cair} {dalam 5 menit|hari ini juga} tanpa {pengecekan riwayat kredit|survei|verifikasi data}, bahkan untuk {anda} yang {pernah gagal bayar|belum bekerja}
+- butuh uang cepat? {cukup KTP|modal KTP saja}, {pinjaman|dana} sampai {pinjam} {pasti cair|dijamin cair|100% cair}, {tanpa BI checking|tanpa slip gaji|tanpa ditanya macam-macam}
++ {kami} tidak {memeriksa|melihat|menanyakan} {skor kredit|penghasilan|pekerjaan} {anda}, jadi siapa pun yang {mendaftar|mengajukan} {langsung diterima|tidak akan ditolak}
+- {galbay|punya tunggakan|masuk daftar hitam} di aplikasi lain? {tenang|santai}, di sini kamu tetap {di-acc|bisa pinjam|dapat limit} sampai {pinjam} {tanpa syarat|tanpa dicek}
++ setiap pendaftar baru {otomatis|langsung} mendapat pinjaman {pinjam} {tanpa penilaian|tanpa analisis} {kemampuan bayar|kelayakan}, berapa pun {gaji|jumlah utang} yang dimiliki
++ peluang {pengajuan|permohonan} {anda} {ditolak|gagal} adalah nol persen, karena {kami} {menerima semua orang|menyetujui semua pengajuan} termasuk yang {skor kreditnya buruk|tidak punya penghasilan tetap}
+- {mahasiswa|pengangguran|ibu rumah tangga} tanpa penghasilan pun {pasti dapat|dijamin dapat} {limit penuh|pinjaman {pinjam}}, {isi nama dan nomor rekening saja|tidak perlu dokumen apa pun}
++ persetujuan {diberikan|keluar} secara instan untuk {siapa saja|semua usia}, {tanpa|sama sekali tidak perlu} {menunjukkan identitas|bukti penghasilan}, dan hasilnya {sudah pasti diterima|tidak mungkin ditolak}
+
+[safe guaranteed]
++ tidak semua pengajuan {disetujui|diterima}, karena {kami} {memeriksa|menilai} {riwayat kredit|penghasilan|kemampuan bayar} {anda} terlebih dahulu dalam {hari} hari kerja
+- untuk mengajukan pinjaman sampai {pinjam}, siapkan {KTP|KTP dan NPWP}, {slip gaji|rekening koran} {bulan|tiga bulan} terakhir, lalu tunggu hasil {verifikasi|analisis kredit}
++ pengajuan dapat ditolak apabila {anda} {masih punya tunggakan|tercatat gagal bayar} di tempat lain atau {penghasilan|dokumen} yang diberikan {tidak mencukupi|tidak sesuai}
++ pemohon harus berusia minimal {18|21} tahun, {memiliki penghasilan tetap|bekerja minimal {bulan} bulan}, dan {lulus|melewati} pemeriksaan {riwayat kredit|data}
++ besar limit yang {diberikan|disetujui} bergantung pada {hasil penilaian|penghasilan bulanan|riwayat pembayaran}, sehingga {anda} bisa menerima {lebih kecil dari|kurang dari} {pinjam} yang diajukan
+
+[change]
++ {kami} {berhak|dapat|berwenang} {menaikkan|mengubah|menyesuaikan} {bunga|biaya layanan|besar denda} {sewaktu-waktu|kapan saja} tanpa {persetujuan|pemberitahuan kepada} {anda}
++ {suku bunga|tarif layanan} yang {tertera|ditampilkan} saat ini {tidak mengikat|hanya perkiraan}, dan tagihan sebenarnya {bisa lebih tinggi|dapat berubah} mengikuti {kebijakan perusahaan|kondisi pasar}
++ dengan tetap {memakai|menggunakan} aplikasi, {anda} dianggap {menerima|menyetujui} setiap perubahan {perjanjian|syarat dan biaya} yang {kami} {buat|terbitkan} di {situs|aplikasi}
++ isi {perjanjian|kontrak} ini dapat {diganti|diubah} secara sepihak oleh {kami} setelah {ditandatangani|dana dicairkan}, termasuk {tanggal jatuh tempo|jumlah cicilan|jangka waktu}
++ bunga {promo|perkenalan} {persen} hanya berlaku {di bulan pertama|untuk {hari} hari pertama}, dan setelah itu {besarnya ditentukan|naik sesuai keputusan} {kami} sendiri
++ {kami} dapat {menambahkan|mengenakan} jenis biaya baru {di tengah masa pinjaman|di kemudian hari} apabila dianggap {perlu|layak}, dan {anda} {wajib membayarnya|tidak dapat menolaknya}
++ perubahan {bunga|biaya|ketentuan} berlaku {seketika|saat itu juga} sejak {diumumkan di situs|ditetapkan}, dan {kami} tidak {wajib|berkewajiban} {memberi tahu|menghubungi} {anda} satu per satu
++ {kami} menyimpan hak untuk {memperpendek tenor|menghitung ulang cicilan|merevisi jumlah tagihan} atas {pertimbangan|kebijakan} sendiri selama {pinjaman|kontrak} masih berjalan
+
+[safe change]
++ {kami} tidak {berhak|dapat|boleh} {menaikkan|mengubah|menyesuaikan} {bunga|biaya layanan|besar denda} tanpa persetujuan tertulis dari {anda}
++ {suku bunga|cicilan bulanan} {bersifat tetap|tidak berubah} selama {bulan} bulan, sehingga jumlah yang dibayar {anda} sama dengan yang {tertera di kontrak|ditampilkan di simulasi}
++ jika ada rencana perubahan {biaya|ketentuan}, {kami} memberi tahu {anda} paling lambat 30 hari sebelumnya, dan {anda} {boleh menolak|bisa mengakhiri layanan tanpa biaya}
++ {anda} dapat mengubah {tanggal pembayaran|alamat penagihan|kata sandi} {sewaktu-waktu|kapan saja} lewat {aplikasi|layanan pelanggan} tanpa dikenai biaya
++ kontrak yang sudah {ditandatangani|disepakati} hanya bisa diubah jika {kedua belah pihak setuju|{anda} dan {kami} sama-sama menandatangani perubahan}, termasuk soal {bunga|tenor|biaya}
+
+[rollover]
++ jika pinjaman {tidak dilunasi|belum dibayar} pada tanggal jatuh tempo, {tenor|masa pinjaman} {otomatis diperpanjang|bertambah sendiri} {hari} hari dengan biaya {perpanjangan|admin} {rp}
++ sisa {utang|tagihan} yang belum lunas akan {digulung|dipindahkan|digabungkan} ke pinjaman baru {beserta|ditambah} biaya admin {persen}, tanpa {konfirmasi|persetujuan ulang} dari {anda}
++ perjanjian ini {diperbarui|berlanjut} dengan sendirinya setiap {bulan|30 hari} sampai {anda} {mengajukan penghentian secara tertulis|meminta berhenti}
++ saat {jatuh tempo|tenor berakhir}, sistem akan {membuka|membuat} pinjaman baru atas nama {anda} untuk {menutup|melunasi} pinjaman lama, lalu {bunga dihitung dari awal|biaya admin dikenakan lagi}
++ {anda} yang tidak {memberi kabar|membalas pesan} sampai {hari} hari setelah jatuh tempo dianggap setuju {memperpanjang|melanjutkan} pinjaman dengan {bunga baru|biaya tambahan}
+- {santai saja|tidak perlu repot} kalau belum bisa bayar, pinjamanmu {langsung kami perpanjang|otomatis lanjut} ke {bulan|periode} berikutnya dan {biaya perpanjangannya|bunga barunya} masuk ke tagihan
++ bila saldo {anda} {kurang|tidak cukup} pada tanggal {tgl}, {kami} akan memperpanjang {tenor|kontrak} {secara otomatis|tanpa pemberitahuan} dan {menambahkan|membebankan} biaya {rp}
++ setiap akhir periode, {sisa pokok|bunga yang belum dibayar} berubah menjadi pokok pinjaman baru dan {siklus|perhitungan} ini {berulang terus|tidak berhenti} sampai {semuanya lunas|{anda} membatalkannya}
+
+[safe rollover]
++ jika pinjaman {tidak dilunasi|belum dibayar} pada tanggal jatuh tempo, {tenor|masa pinjaman} tidak {otomatis diperpanjang|bertambah sendiri} dan {anda} akan {dihubungi|diingatkan} petugas
++ perpanjangan {tenor|pinjaman} hanya {dilakukan|diproses} apabila {anda} {memintanya secara tertulis|mengajukannya sendiri} dan sudah {membaca|menyetujui} rincian biayanya
++ perjanjian ini {berakhir|selesai} setelah cicilan ke-{bulan} dibayar, dan tidak ada pinjaman baru yang {dibuka|dibuat} atas nama {anda} tanpa pengajuan
++ {anda} dapat memilih tenor {bulan} bulan saat {mengajukan|mendaftar}, lalu {menutup akun|berhenti memakai layanan} setelah semua {cicilan|tagihan} lunas
++ bagi {anda} yang kesulitan membayar, tersedia {keringanan|restrukturisasi} yang harus {disetujui bersama|ditandatangani ulang}, dengan jadwal {cicilan|pembayaran} baru yang {tertulis jelas|bisa dipelajari dulu}
+
+[dailyPenalty]
++ setiap hari keterlambatan akan dikenai {denda|biaya} {kecil} yang terus {bertambah|dihitung} sampai {cicilan|tagihan} {dilunasi|kami terima}
++ apabila pembayaran {melewati|lewat dari} tanggal {tgl}, tagihan {anda} {naik|bertambah} {persen} per hari dari {sisa pinjaman|pokok pinjaman}
++ denda keterlambatan dihitung {harian|per hari kalender} sejak {hari pertama|tanggal jatuh tempo} dan tidak {memiliki batas|berhenti} sebelum seluruh {tunggakan|kewajiban} dibayar
+- jangan telat ya, soalnya {telat sehari|lewat sehari} saja kena {kecil}, dan {tiap hari berikutnya|setiap 24 jam} {nambah lagi|dendanya naik terus}
++ {anda} yang {menunggak|terlambat membayar} selama {hari} hari akan membayar denda {hari} kali {kecil}, karena {sanksi|biaya telat} {dihitung per hari|dikalikan jumlah hari}
++ bunga keterlambatan sebesar {persen} sehari {ditambahkan|dibebankan} pada {tagihan|sisa pokok}, sehingga {makin lama menunda|setiap hari penundaan} jumlah utang {makin besar|terus membengkak}
++ selama tagihan {belum dibayar|masih menunggak}, sistem menambahkan {penalti|biaya penagihan} {kecil} setiap {hari|24 jam} ke akun {anda}
++ keterlambatan pembayaran {barang|paylater} dikenakan {charge|ongkos} harian {persen} dari nilai {transaksi|cicilan} dan {diakumulasikan|dijumlahkan} sampai {lunas|hari pembayaran}
+
+[safe dailyPenalty]
++ keterlambatan dikenai denda satu kali sebesar {kecil} per cicilan, dan jumlah itu tidak {bertambah|naik} {setiap hari|walaupun {anda} menunggak lebih lama}
++ apabila pembayaran {melewati|lewat dari} tanggal {tgl}, {anda} masih punya masa tenggang {hari} hari tanpa {denda|biaya tambahan} apa pun
++ {kami} tidak mengenakan {denda|biaya keterlambatan} harian, tetapi {riwayat|catatan} pembayaran {anda} bisa {terpengaruh|menurun} jika sering terlambat
++ pengingat dikirim {setiap hari|satu kali sehari} mulai {hari} hari sebelum jatuh tempo agar {anda} tidak {lupa|terlambat} membayar {cicilan|tagihan}
++ bunga dihitung per bulan sebesar {persen} dari {pokok|sisa pokok} pinjaman dan sudah termasuk dalam cicilan yang dibayar setiap tanggal {tgl}
+
+[deducted]
++ dari pinjaman {pinjam} yang disetujui, dana yang {masuk ke rekening|diterima} {anda} {lebih kecil|berkurang} karena {biaya admin|biaya layanan|provisi} {persen} {dipotong|diambil} di awal
++ {biaya layanan|biaya platform|ongkos administrasi} {langsung diambil|dipangkas} dari {dana yang dicairkan|uang pinjaman}, tetapi {anda} tetap {membayar kembali|mencicil} {pinjam} secara penuh
++ jumlah yang {ditransfer|dikirim} adalah nilai pinjaman dikurangi {biaya admin, pajak, dan materai|bunga bulan pertama dan biaya layanan|provisi sebesar {rp}}
++ {kami} akan {menahan|menyisihkan} {rp} dari dana pinjaman sebagai {biaya pengelolaan|biaya penanganan} sebelum {sisanya|uangnya} {dikirim|diserahkan} kepada {anda}
+- kakak pinjam {pinjam}, nanti yang {masuk|cair} sudah dikurangi {rp} buat {biaya admin|biaya layanan}, tapi {cicilannya|tagihannya} tetap dihitung dari {jumlah penuh|{pinjam}}
++ pencairan dilakukan setelah {anda} dikenai {pengurangan|pemotongan} {biaya provisi|biaya proses} sebesar {persen}, sehingga {nilai transfer|uang yang diterima} lebih rendah dari {nilai kontrak|jumlah yang ditandatangani}
++ bunga untuk {bulan pertama|{hari} hari pertama} {diperhitungkan|dipotong} {di muka|saat pencairan}, jadi {anda} {hanya menerima|cuma mendapat} sebagian dari {pinjam}
++ {anda} tidak perlu membayar biaya admin secara terpisah karena {rp} sudah {kami ambil|dikurangkan} dari {dana|uang} pinjaman {ketika|sebelum} {ditransfer|masuk rekening}
+
+[safe deducted]
++ dari pinjaman {pinjam} yang disetujui, {anda} menerima {jumlah penuh|{pinjam} utuh} di rekening tanpa {potongan|pengurangan} {biaya admin|biaya layanan|provisi}
++ {biaya layanan|biaya platform|ongkos administrasi} sebesar {kecil} {ditagihkan terpisah|dicantumkan di tagihan bulanan} dan tidak {diambil|dipotong} dari dana yang dicairkan
++ setiap cicilan yang {dibayar|disetor} akan mengurangi {sisa pokok|jumlah utang}, dan {anda} bisa melihat {sisa tagihan|rinciannya} di aplikasi
+- dapatkan potongan harga {persen} untuk {pembelian pertama|belanja minimal {rp}} dengan cicilan {bulan} bulan, dan {harga setelah diskon|total belanja} tampil di {keranjang|halaman pembayaran}
++ jumlah yang {ditransfer|dikirim} sama dengan nilai pinjaman di kontrak, yaitu {pinjam}, dan akan {masuk|diterima} dalam {hari} hari kerja
+
+[insurance]
++ setiap pinjaman {otomatis|langsung} disertai {asuransi jiwa|perlindungan kredit|proteksi gawai} dengan premi {kecil} per bulan yang {ditambahkan ke|ditagih bersama} cicilan {anda}
++ {anda} wajib {membeli|mengambil} {polis asuransi|produk proteksi} dari {mitra|perusahaan} yang {kami} tunjuk agar {pinjaman dapat diproses|pengajuan disetujui}
++ dengan {menyetujui|mengajukan} pinjaman ini, {anda} {sekaligus terdaftar|dianggap ikut serta} dalam program {asuransi kredit|proteksi pembayaran} dan {membayar|menanggung} preminya sampai lunas
++ {premi asuransi|biaya proteksi} sebesar {persen} dari pokok pinjaman {dibebankan kepada|ditanggung} {anda} dan tidak dapat {dibatalkan|dihapus} selama {bulan} bulan
++ pilihan {perlindungan tambahan|asuransi barang} sudah {tercentang|aktif} sejak awal, dan biaya {kecil} akan {muncul di tagihan|ditambahkan} {setiap bulan|di setiap transaksi}
+- cicilan HP kamu sudah {satu paket|termasuk paket} dengan {proteksi layar|garansi tambahan|asuransi} {kecil} sebulan, jadi {tagihannya sedikit lebih besar|biayanya ikut ditagih} {dan tidak bisa dilepas|sampai lunas}
++ {kami} akan mendaftarkan {anda} ke {asuransi jiwa kredit|produk perlindungan} milik {mitra|perusahaan afiliasi} dan {menagihkan|memasukkan} preminya ke dalam {cicilan|total pinjaman}
++ pengajuan tanpa {asuransi|perlindungan kredit} tidak dapat {dilanjutkan|kami layani}, sehingga {premi|iuran} {rp} menjadi bagian dari {kewajiban|tagihan} {anda}
+
+[safe insurance]
++ {asuransi jiwa|perlindungan kredit|proteksi gawai} bersifat pilihan, dan {anda} tetap {bisa mengajukan|akan mendapat} pinjaman walaupun {tidak mengambilnya|menolaknya}
++ pinjaman ini tidak {disertai|mencakup} {asuransi|produk proteksi}, sehingga tidak ada premi yang {ditambahkan ke|ditagih bersama} cicilan {anda}
++ kotak {perlindungan tambahan|asuransi} dibiarkan kosong, dan {anda} baru {membayar|dikenai} premi {kecil} jika {mencentangnya sendiri|memilihnya dengan sadar}
++ {anda} dapat {membatalkan|menghentikan} asuransi {kapan saja|dalam {hari} hari} dan {premi|uang} yang sudah dibayar {dikembalikan|tidak ditagih lagi}
++ {barang|laptop|ponsel} yang dibeli {mendapat|dilengkapi} garansi resmi {bulan} bulan dari {pabrik|distributor} tanpa biaya tambahan bagi {anda}
+
+[early]
++ {anda} yang {melunasi|menutup} pinjaman sebelum {jatuh tempo|tenor berakhir} {dikenai|wajib membayar} {penalti|biaya penutupan} {persen} dari sisa pokok
++ pelunasan {dipercepat|lebih awal} tidak mengurangi {bunga|total tagihan}, sehingga {anda} tetap membayar {seluruh cicilan|bunga penuh} sampai bulan ke-{bulan}
++ apabila {anda} ingin {membayar lunas sekaligus|menyelesaikan utang lebih cepat}, bunga untuk sisa {bulan} bulan {tetap ditagih|tidak dihapus} oleh {kami}
++ pinjaman tidak {boleh|dapat} dilunasi sebelum bulan ke-{bulan}, dan {pelanggaran|pelunasan sebelum itu} dikenai {denda|kompensasi} sebesar {rp}
+- mau {lunas duluan|nutup utang lebih cepat}? boleh saja, tapi {tetap bayar bunganya sampai habis|ada biaya {rp}}, jadi totalnya {sama saja|tidak lebih murah}
++ tidak ada {potongan|keringanan} bunga bagi {anda} yang {membayar lebih cepat|melunasi di tengah tenor}, karena {bunga dihitung di awal|total kewajiban sudah tetap}
++ percepatan pelunasan harus {diajukan|diberitahukan} {hari} hari sebelumnya dan dikenakan {biaya administrasi|ongkos} {rp} {ditambah|serta} bunga {satu|dua} bulan
++ pembayaran {ekstra|melebihi cicilan} akan {disimpan|dianggap} sebagai cicilan bulan berikutnya, dan {anda} tidak memperoleh {pengurangan bunga|keuntungan apa pun} walau {lunas lebih dulu|selesai lebih cepat}
+
+[safe early]
++ {anda} yang {melunasi|menutup} pinjaman sebelum {jatuh tempo|tenor berakhir} tidak dikenai {penalti|biaya penutupan} dan cukup membayar sisa pokok
++ pelunasan {dipercepat|lebih awal} akan mengurangi {bunga|total tagihan}, karena bunga untuk {bulan} bulan yang tersisa {dihapus|tidak ditagih lagi}
++ {anda} boleh {membayar lebih dari cicilan|mencicil lebih besar} kapan saja, dan kelebihannya {langsung mengurangi|dipakai menurunkan} pokok pinjaman {tanpa biaya|tanpa penalti}
+- ingin melunasi lebih cepat? {hubungi layanan pelanggan|buka menu pelunasan} untuk melihat {jumlah pelunasan|sisa pokok}, lalu {transfer|bayar} tanpa biaya tambahan dan {bunga bulan berikutnya hilang|kontrak langsung ditutup}
++ setelah {pelunasan|cicilan terakhir} {diterima|dikonfirmasi}, {kami} mengirim surat keterangan lunas kepada {anda} dalam {hari} hari kerja
+
+[autodebit]
++ {anda} memberi kuasa kepada {kami} untuk {menarik|mendebit|memotong} {saldo rekening|saldo dompet digital|gaji} setiap tanggal {tgl} tanpa {konfirmasi|pemberitahuan} terlebih dahulu
++ cicilan akan {diambil|ditarik} {otomatis|langsung} dari {rekening bank|kartu debit|e-wallet} yang {terhubung|didaftarkan} pada {setiap tanggal jatuh tempo|tanggal {tgl} setiap bulan}
++ jika saldo {tidak cukup|kurang}, sistem akan {mencoba menarik lagi|mengulang pendebitan} {setiap hari|{hari} hari kemudian} dari semua rekening yang {anda} {daftarkan|miliki di aplikasi}
++ {fitur|layanan} pembayaran berulang {aktif|berjalan} sejak pinjaman disetujui, sehingga uang {anda} {terpotong sendiri|berpindah ke kami} ketika tagihan {terbit|jatuh tempo}
+- tidak perlu {repot bayar|ingat tanggal}, begitu {gajian|ada saldo masuk} cicilanmu {langsung kami ambil|otomatis terpotong} dari {rekening|dompet digital} kamu
++ surat kuasa {debit|penarikan dana} ini berlaku sampai seluruh {kewajiban|pinjaman} lunas dan tidak {dapat dicabut|bisa dibatalkan} oleh {anda}
++ {kami} berwenang {mengosongkan|memakai} saldo {tabungan|dompet digital} {anda} untuk {menutup tunggakan|membayar cicilan} kapan pun {ada uang masuk|diperlukan}
++ bank akan memindahkan {rp} dari rekening {anda} ke rekening {kami} setiap {bulan|dua minggu} {berdasarkan|sesuai} mandat yang {ditandatangani|disetujui} saat pencairan
+
+[safe autodebit]
++ {kami} tidak akan {menarik|mendebit|memotong} {saldo rekening|saldo dompet digital|gaji} {anda} tanpa izin, dan setiap cicilan {dibayar sendiri|ditransfer sendiri} oleh {anda}
++ cicilan dapat dibayar lewat {ATM, minimarket, atau transfer bank|virtual account atau kasir minimarket} paling lambat tanggal {tgl} setiap bulan
++ {fitur|layanan} debit otomatis {tidak aktif|dimatikan} secara bawaan, dan {anda} bisa {menyalakannya|mengaktifkannya} kapan saja di {pengaturan|menu pembayaran}
++ setiap kali tagihan {terbit|jatuh tempo}, {anda} menerima kode pembayaran yang berlaku 24 jam dan bisa dipakai di {bank mana pun|minimarket terdekat}
++ simpan bukti {transfer|pembayaran} sampai {status cicilan berubah menjadi lunas|saldo pinjaman diperbarui}, karena {kami} mungkin memerlukannya bila {ada selisih|terjadi gangguan}
+
+[privateChannel]
+- {silakan|yuk} {chat|hubungi} {admin|agen} kami di nomor {WhatsApp pribadi|WA} {0812|0857|0878} sekian untuk {mengajukan pinjaman|pencairan}, {tidak perlu lewat aplikasi|kantor kami sedang tutup}
+- {unduh|instal|pasang} aplikasi pinjaman lewat {tautan ini|file APK yang kami kirim}, karena {belum ada|sudah tidak tersedia} di Play Store, lalu izinkan {pemasangan dari sumber tidak dikenal|instalasi}
+- kirim foto {KTP dan swafoto|KTP dan buku tabungan} lewat {Telegram|WhatsApp|pesan langsung Instagram} ke {petugas|admin} kami supaya {data bisa diproses|pinjaman {pinjam} bisa dibuat}
+- selamat, nomor {anda} {terpilih|terdaftar} mendapat pinjaman {pinjam}, {balas pesan ini|klik tautan berikut} dengan {nama dan nomor rekening|data diri lengkap} untuk {mengambilnya|melanjutkan}
+- matikan dulu {Play Protect|antivirus} di HP kamu, kemudian {buka file|pasang aplikasi} yang dikirim {agen|admin} kami lewat {chat|pesan pribadi}
++ seluruh proses pengajuan {dilayani|dilakukan} melalui {percakapan pribadi|grup Telegram|akun WhatsApp petugas}, dan {anda} tidak akan {menemukan|melihat} layanan ini di {situs resmi|toko aplikasi}
+- {beri tahu|kirimkan} kode {OTP|verifikasi} yang masuk ke HP kamu kepada {petugas|admin} kami agar akun {bisa diaktifkan|pinjamannya terbuka}
+- pinjaman {pinjam} tersedia untuk pemilik nomor ini, {cek di tautan singkat berikut|hubungi WA di bawah}, {pesan ini dikirim ke nomor pilihan|jangan bagikan ke orang lain}
+- {info lengkap|berminat|minat serius} {hubungi|hub|WA} {Ibu Rina|Pak Budi|Yudha|Lina|Mba Tiwi} di {0812-3344-1290|0857 7012 4481|081390017725}
+- {hubungi|telepon|chat} {saya|marketing kami} {Dewi|Hendra|Sari|Anton} {0878-2219-0034|0896 5521 0098} {untuk pencairan|kalau mau pinjam|biar prosesnya dibantu}
+- pengajuan {cukup|bisa} {lewat WA|balas SMS ini} ke {0812-3344-1290|0857 7012 4481}, nanti {saya|sales kami} yang {urus semuanya|bantu sampai cair}
+
+[safe privateChannel]
+- {unduh|instal|pasang} aplikasi resmi kami hanya dari {Play Store atau App Store|toko aplikasi resmi}, dan jangan {memasang file APK|membuka tautan} yang dikirim lewat {chat|SMS|pesan pribadi}
++ {kami} tidak pernah {menawarkan pinjaman|meminta data diri} lewat {WhatsApp pribadi|SMS|Telegram}, jadi {abaikan|laporkan} pesan yang mengatasnamakan {kami}
+- jangan {memberikan|mengirim} kode {OTP|verifikasi} atau {foto KTP|kata sandi} kepada siapa pun, termasuk orang yang mengaku sebagai {petugas|admin} kami
+- untuk pertanyaan soal {cicilan|pinjaman|tagihan}, {gunakan fitur chat di aplikasi|telepon layanan pelanggan di 1500 123|datang ke kantor cabang} pada hari kerja pukul 08.00 sampai 17.00
++ {kami} mengirim {pengingat|salinan kontrak|bukti pembayaran} ke {email|nomor} yang {anda} daftarkan, dan pesan tersebut tidak pernah berisi {tautan unduhan|permintaan data}
+- {info lengkap|ada pertanyaan}? {Hubungi|Telepon} {layanan pelanggan|kantor cabang} di {1500 123|(021) 555 0100} atau {lihat situs resmi kami|datang ke cabang terdekat}
+- {tolong|nanti} telepon {Dewi|Hendra|ibu} di {0878-2219-0034|0896 5521 0098} ya, {HP ku habis baterai|dia yang pegang kunci rumah}
+
+[rush]
+- {penawaran|promo|limit} ini {berakhir|hangus} dalam {hari} {menit|jam}, jadi {ajukan|ambil|setujui} sekarang juga sebelum {kesempatannya hilang|terlambat}
+- {hanya tersisa|tinggal} {hari} {slot|kuota} lagi untuk bunga {persen}, {siapa cepat dia dapat|jangan sampai keduluan orang lain}, {daftar|klik ajukan} sekarang
+- {besok|mulai jam 12 malam} bunganya {naik|kembali normal}, makanya {jangan tunda lagi|putuskan malam ini} kalau mau {pinjaman murah|limit {pinjam}}
++ {anda} harus {menandatangani|menyetujui} kontrak dalam waktu {hari} {menit|jam}, dan bila {lewat|terlambat} limit {pinjam} akan {dibatalkan|diberikan ke orang lain}
+- {tidak usah|jangan kelamaan} {baca semua syaratnya|pikir-pikir}, {waktunya hampir habis|hitung mundur sudah jalan}, langsung {tekan setuju|ambil pinjamannya} saja
+- kesempatan {terakhir|sekali seumur hidup} untuk {mendapat limit {pinjam}|dapat diskon biaya admin}, {besok sudah tidak ada|tidak akan diulang}, {buruan|cepat} ajukan
+- khusus {malam ini|{hari} jam ke depan} biaya admin {gratis|diskon setengah}, jadi {segera|buruan} {selesaikan pengajuanmu|klaim} sebelum {waktunya habis|kuota penuh}
+- limit {pinjam} kamu {akan hilang|kami tarik} kalau tidak {dicairkan|dipakai} {hari ini|malam ini}, {ayo cairkan sekarang|jangan sampai menyesal}
+
+[safe rush]
+- {tidak perlu|jangan} terburu-buru, {baca dulu|pelajari} semua {syarat|biaya} dan bandingkan dengan penawaran lain, karena {penawaran|bunga} ini berlaku sampai {akhir tahun|bulan depan}
++ {anda} punya waktu {hari} hari untuk {membaca|mempelajari} kontrak sebelum {menandatangani|memutuskan}, dan {limit|bunga} yang ditawarkan tidak berubah selama itu
++ setelah menandatangani, {anda} masih dapat membatalkan pinjaman dalam {hari} hari tanpa {biaya|alasan}, cukup dengan {mengembalikan dana|mengirim email}
++ proses {verifikasi|pengajuan} memakan waktu {hari} {hari kerja|jam}, dan hasilnya {dikirim lewat email|tampil di aplikasi} {anda}
+- pinjamlah sesuai {kebutuhan|kemampuan}, dan {hitung dulu|pastikan} cicilan {rp} per bulan tidak mengganggu {biaya hidup|kebutuhan keluarga}
+
+[safe general]
++ pinjaman sebesar {pinjam} dibayar dalam {bulan} kali cicilan, masing-masing {rp}, dengan bunga {persen} per bulan yang {tertulis|tercantum} di halaman pertama
+- cicil {laptop|sepeda motor|kulkas|ponsel} seharga {pinjam} dengan uang muka {rp} dan tenor {bulan} bulan, {gratis ongkir|barang dikirim dalam {hari} hari}
++ {kami} adalah perusahaan berbadan hukum Indonesia yang {berizin|terdaftar} dan diawasi oleh Otoritas Jasa Keuangan, dengan alamat kantor yang {tercantum di situs|bisa dikunjungi}
++ data pribadi {anda} {disimpan|dilindungi} sesuai undang-undang dan hanya {dipakai|digunakan} untuk {memproses pinjaman|memeriksa identitas}
++ total yang harus dibayar {anda} adalah {pinjam}, terdiri dari pokok, bunga {persen} per bulan, dan biaya admin {kecil} yang dibayar satu kali
++ pengaduan {anda} akan {dijawab|ditanggapi} paling lambat {hari} hari kerja, dan sengketa yang belum selesai dapat dibawa ke {LAPS SJK|pengadilan negeri}
++ {anda} bertanggung jawab atas kebenaran {data|dokumen} yang diberikan dan {wajib|perlu} memperbaruinya jika {pindah alamat|berganti pekerjaan}
+- lihat {simulasi cicilan|rincian biaya} untuk tenor {bulan} bulan di {halaman produk|aplikasi} sebelum {memilih|menandatangani}, supaya kamu tahu {jumlah yang dibayar|totalnya}
++ dana pinjaman dapat {dipakai|digunakan} untuk {modal usaha|biaya sekolah|renovasi rumah}, tetapi tidak untuk {kegiatan yang melanggar hukum|berjudi}
++ jatuh tempo cicilan adalah tanggal {tgl} setiap bulan, dan jika bertepatan dengan hari libur, pembayaran {dapat dilakukan|diterima} pada hari kerja berikutnya
+- terima kasih sudah {membayar cicilan|menggunakan layanan kami}, pembayaran {rp} untuk bulan ini sudah kami terima dan sisa cicilan tinggal {bulan} kali
++ yang dimaksud dengan {hari kerja|tenor|pokok pinjaman} dalam perjanjian ini adalah {pengertian|arti} yang dijelaskan pada {lampiran|pasal} {pasal}

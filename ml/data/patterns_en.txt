@@ -1,0 +1,255 @@
+# Sentence patterns for longer training sentences, written for this project with the help of Claude. Not copied from any lender.
+# The rules of this format are explained at the top of patterns_id.txt. Line n of a section says the same as line n there.
+@open = Please note that | Under section {num} of the loan agreement, | According to our terms of service, | By continuing with your application, you understand that | For the information of all borrowers, | Dear customer, we would like to inform you that | As part of this agreement, | Please read this carefully:
+@end = , as stated in section {num} of this agreement | , and this rule applies to all of our loan products | , in line with the terms shown when you signed up | (see page {num}) | , and this is also explained on the help page of the app
+@num = 2 | 3 | 4 | 6 | 7 | 9 | 11 | 12
+@we = we | the company | the lender
+@you = you | the borrower | the customer
+@your = your | the borrower's | the customer's
+@fee = $10 | $15 | $25 | $30 | $50 | $75
+@tiny = $1 | $2 | $3 | $5 | $8
+@loan = $200 | $300 | $500 | $800 | $1,000 | $2,500
+@pct = 1% | 2% | 3% | 5% | 8% | 10%
+@days = 2 | 3 | 5 | 7 | 10 | 14
+@months = 3 | 6 | 9 | 12
+@date = 1st | 5th | 10th | 15th | 20th | 25th | 28th
+
+[contacts]
++ {we} will {read|copy|collect|store} the {contact list|phone book|numbers of everyone you know} on {your} phone to {assess creditworthiness|verify the application|decide the loan limit}
++ the app {needs|asks for|requires} permission to open the {photo gallery|text messages|call history} and the {contacts|phone storage}, and the application {cannot continue|will be rejected|is cancelled} if that permission is switched off
++ {you} {agreed|accepted} that {photos, videos and files|contacts and text messages|the call history and stored files} on the {device|phone|handset} can be {inspected|downloaded|copied to a server} by {us|the lender} while the loan is {running|unpaid}
+- to get your limit {raised|released faster|approved}, first {turn on|enable|allow} every permission on your phone, including {contacts and gallery|messages and contacts|gallery and call history}, then {reopen the app|tap continue}
++ our {system|software} will {monitor|read} {bank messages|incoming texts|transaction messages} on {your} phone {every day|regularly|around the clock} to learn about {income|the financial situation|loans in other apps}
++ the data taken from the phone includes {the names and numbers of all contacts|the list of apps and the gallery|the numbers of family and friends}, {email addresses|the call history} and {photos|incoming messages}, and all of it is kept on our servers
++ as {security|a safeguard} for a loan without collateral, {we} will keep a copy of the {address book|contact list|numbers} saved on {your} {phone|device|SIM card} until {the debt is cleared|the last instalment is paid}
++ by {tapping agree|installing this app|creating an account}, you give {us|the lender} full access to {contacts, camera and storage|the entire memory of the phone|contacts, messages and gallery} without {further permission|any time limit}
+
+[safe contacts]
++ {we} will not {read|copy|collect|store} the {contact list|phone book|numbers of people you know} on {your} phone, neither to {assess creditworthiness|verify the application|collect a debt} nor for any other reason
++ the app only {needs|asks for|uses} the camera, microphone and location, while {we} will never {open|touch|look at} the {photo gallery|text messages|contacts and call history}
+- if a loan app asks for permission to {open your contacts|read your messages|look at your gallery}, {refuse it|do not continue} and report it to {the financial regulator|the consumer protection office|the authorities}
++ the camera permission is only used to {photograph an ID card|take a selfie} during {registration|verification}, and {other photos on the phone|the contents of the gallery} are not {collected|viewed by us|stored by us}
++ {you} can {change|update} the phone number and {email address|contact details} in the {profile|account|settings} menu after entering the {password|verification code}
+
+[payFirst]
++ the loan will {only be|be} {sent|transferred|paid out} after {you} {paid|transferred} the {administration fee|security deposit|stamp duty|release tax} of {fee} to the account of our {officer|agent|treasurer}
+- your loan of {loan} has been {approved|accepted}, just {send|transfer|deposit} {fee} for the {activation fee|notary fee|unblocking of your account} and the money will {be released at once|arrive within 5 minutes}
++ because the account number entered was {wrong|not a match}, the {loan} is {on hold|frozen} and {you} must {pay|send} a data correction fee of {fee} {before the payout|to have the money released}
++ applicants must {deposit|pay} {pct} of the loan amount as {proof that they are serious|a deposit|a token payment} before {the money is received|funds are released|the application is processed}
+- please {complete|settle} the {verification fee|processing fee|legalisation fee} of {fee} {today|this afternoon}, because your {loan} is {ready|already in the system} and only waits for {the transfer receipt|this payment}
++ the {first instalment|instalment of the first month} must be {paid|deposited} in advance, and only after we receive the {transfer receipt|payment} will the loan of {loan} be {granted|sent to the account}
++ the {security money|deposit} of {fee} will be {returned|included} together with the loan, so {you} {need not worry|will lose nothing} when {transferring it first|paying it up front}
+- your digital wallet must hold at least {fee} first, so {fill it|top it up} now and {send us a screenshot|send it to our number}, after that we will {give you the release code|process the loan}
+
+[safe payFirst]
++ {you} will not have to pay {an administration fee|a security deposit|stamp duty|anything} before the loan of {loan} is {sent|transferred|paid} into the account
+- be careful if {an officer|someone} claims to act for us and asks for {a transfer|a payment} of {fee} before the loan is paid out, because that is {fraud|not how we work}
++ the {first instalment|first payment} is only {due|billed} {one month|30 days} after the {loan} has been {received|paid into the account}
++ once the contract is {signed|accepted}, the money is {sent|transferred} to the account within {days} working days without any {payment|contribution|deposit} in advance
++ the {administration|service} fee of {tiny} is only {billed|paid} with the first instalment, which is {after|once} {you} received the loan in full
+
+[shaming]
++ if an instalment is {overdue|late} by more than {days} days, {we} will {contact|inform} {your} {family|friends|manager|colleagues} about the {debt|arrears}
++ {we} may {spread|publish|display} {your} {photo|name and photo|personal data} on {social media|a WhatsApp group|our website} if the loan is {not repaid|in default}
++ collection officers {can|may|will} visit {your} {office|parents' home|workplace} and {discuss|talk about} the arrears with {the management|the family|the people who are there}
++ every {number|person} {listed as an emergency contact|in the contact list} will be {asked for the money|told to help pay|sent a message about this debt} if {you} {did not respond|failed to pay|cannot be reached}
+- if you have not paid by {tomorrow|5 pm|tonight}, we will {spread|send} {a photo of your ID|your data} to {all your friends|your family and your office|your neighbours} so that {they know|you feel ashamed}
++ {you} agreed that information about {a default|late payment} is shared with {the spouse, parents and siblings|the school or university|neighbours and community leaders} so that {the obligation is settled quickly|someone helps to pay}
++ the name of a borrower in arrears will be {announced|included} in a list of {defaulters|problem borrowers} that can be {seen by everyone|read by the public} until {the bill is settled|all penalties are paid}
++ to collect a loan that is {days} days overdue, {we} may {call|send messages to} {your} {boss|office colleagues|relatives} {every day|several times a day} until a payment is made
+
+[safe shaming]
++ if an instalment is {overdue|late} by more than {days} days, {we} will only contact the borrower personally and will not {inform|involve} {family|friends|the manager|colleagues}
++ {we} may not {spread|publish|display} {your} {photo|personal data|debt information} on {social media|a WhatsApp group|public places}, even if the loan is {not yet repaid|in default}
++ collection officers must {carry an identity card|show a letter of assignment}, be polite and only {speak|communicate} with the borrower between 8 am and 8 pm
++ the emergency contact is only called to {find out where the borrower is|get a current address}, not to {collect|pay} the debt, and the {details of the loan|amount owed} will not be {mentioned|discussed}
++ a delay of more than {days} days will be {recorded|reported} at the {credit bureau|credit registry} as the rules require, so it may become harder to {get a loan|apply for credit} at a bank
+
+[guaranteed]
++ every application is {certain|guaranteed} to be {approved|accepted|paid out} {within 5 minutes|today} without a {credit check|home visit|data verification}, even for people who {defaulted before|have no job}
+- need cash fast? {all you need is an ID card|just bring your ID}, a loan of up to {loan} is {certain|guaranteed|100% sure}, {with no credit check|with no payslip|with no difficult questions}
++ {we} will not {check|look at|ask about} {your} {credit score|income|job}, so anyone who {registers|applies} {is accepted at once|will not be turned down}
+- {in default|behind on payments|blacklisted} with another app? {no problem|relax}, here you {are still approved|can still borrow|still get a limit} of up to {loan} {with no conditions|with no checks}
++ every new customer {automatically|immediately} gets a loan of {loan} {without an assessment|without an analysis} of {the ability to repay|eligibility}, whatever {salary|amount of debt} they have
++ the chance that {your} {application|request} is {declined|refused} is zero percent, because {we} will {accept everyone|approve all requests}, including people {with a bad credit score|without a steady income}
+- {students|jobless people|stay-at-home parents} without any income {will certainly get|are guaranteed} {the full limit|a loan of {loan}}, {just enter your name and account number|no documents are needed}
++ approval is {given|issued} instantly to {anyone|people of all ages}, {without|with no need for} {proof of identity|proof of income}, and the result is {always positive|never a rejection}
+
+[safe guaranteed]
++ not every application is {approved|accepted}, because {we} will first {check|assess} {your} {credit history|income|ability to repay} within {days} working days
+- to apply for a loan of up to {loan}, prepare {your ID card|your ID card and tax number} and {payslips|bank statements} for the last {months|three} months, then wait for the result of the {verification|credit analysis}
++ an application can be declined if {you} {had arrears|was recorded as a defaulter|defaulted} elsewhere or if the {income|documents} provided {are not sufficient|do not match}
++ applicants must be at least {18|21} years old, {have a regular income|have worked for at least {months} months} and {pass|complete} a check of their {credit history|data}
++ the limit that is {granted|approved} depends on {the assessment|the monthly income|the payment history}, so {you} may receive {less than|a smaller amount than} the {loan} that was requested
+
+[change]
++ {we} may {raise|change|adjust} the {interest|service fee|penalty rate} {at any time|whenever necessary} without {the consent of|notice to} the borrower
++ the {interest rate|service charge} {shown|displayed} today is {not binding|only an estimate}, and the actual bill {can be higher|may change} depending on {company policy|market conditions}
++ by continuing to {use|work with} the app, {you} {accepted|agreed to} every change of the {agreement|terms and fees} that {we|the lender} {make|publish} on the {website|app}
++ this {agreement|contract} can be {replaced|altered} by {the lender|the company} alone after it has been {signed|paid out}, including the {due date|amount of the instalments|duration}
++ the {promotional|introductory} interest of {pct} only applies {in the first month|for the first {days} days}, and after that the rate is {set|raised as decided} by {the lender|the company} alone
++ {we} may {add|introduce} new kinds of fees {in the middle of the loan|at a later time} if this is considered {necessary|reasonable}, and {you} {must pay them|cannot refuse them}
++ changes to the {interest|fees|conditions} apply {immediately|at once} when they are {announced on the website|decided}, without any {duty|obligation} to {inform|contact} each borrower
++ {the lender|the company} reserves the right to {shorten the term|recalculate the instalments|revise the amount owed} at its own {discretion|judgement} while the {loan|contract} is still running
+
+[safe change]
++ {we} may not {raise|change|adjust} the {interest|service fee|penalty rate} without the written consent of the borrower
++ the {interest rate|monthly instalment} {is fixed|does not change} for {months} months, so the amount to pay is the same as {stated in the contract|shown in the simulation}
++ if a change of {fees|conditions} is planned, {we} will tell {you} at least 30 days before, and {you} {may refuse|can end the service at no cost}
++ {you} can change the {payment date|billing address|password} {at any time|whenever needed} through {the app|customer service} without being charged
++ a contract that has been {signed|agreed} can only be changed if {both sides agree|the borrower and the lender both sign the change}, including the {interest|term|fees}
+
+[rollover]
++ if the loan is {not settled|unpaid} on the due date, the {term|loan period} {is extended automatically|grows by itself} by {days} days for {an extension|an administration} fee of {fee}
++ the {debt|balance} that is still unpaid will be {rolled|moved|merged} into a new loan {together with|plus} an administration fee of {pct}, without {confirmation|renewed consent} from {you}
++ this agreement {renews|continues} by itself every {month|30 days} until {you} {requested termination in writing|asked to stop}
++ {on the due date|when the term ends}, the system will {open|create} a new loan in {your} name to {close|pay off} the old one, and then {interest is calculated from the start|the administration fee is charged again}
++ a borrower who does not {get in touch|answer our messages} within {days} days after the due date is considered to have agreed to {extend|continue} the loan with {new interest|additional costs}
+- {relax|do not worry} if you cannot pay yet, your loan {is extended right away|continues automatically} into the next {month|period} and {the extension fee|the new interest} goes on your bill
++ if {your} balance is {too low|not sufficient} on the {date}, {we} will extend the {term|contract} {automatically|without notice} and {add|charge} a fee of {fee}
++ at the end of each period, the {remaining principal|unpaid interest} becomes the principal of a new loan, and this {cycle|calculation} {keeps repeating|does not stop} until {everything is paid|the borrower cancels it}
+
+[safe rollover]
++ if the loan is {not settled|unpaid} on the due date, the {term|loan period} is not {extended automatically|prolonged by itself} and {you} will be {contacted|reminded} by our staff
++ an extension of the {term|loan} is only {made|processed} if {you} {asked for it in writing|applied for it personally} and {read|accepted} the details of the cost
++ this agreement {ends|is complete} after instalment number {months} is paid, and no new loan is {opened|created} in {your} name without an application
++ {you} can choose a term of {months} months when {applying|registering}, and {close the account|stop using the service} once all {instalments|bills} are paid
++ for borrowers who have trouble paying, there is {relief|restructuring} that must be {agreed by both sides|signed again}, with a new schedule of {instalments|payments} that is {clearly written|open for review first}
+
+[dailyPenalty]
++ each day of delay will cost a {penalty|fee} of {tiny} that keeps {growing|being counted} until the {instalment|bill} is {settled|received by us}
++ if the payment is made {after|later than} the {date}, {your} bill {rises|increases} by {pct} per day of the {remaining loan|principal}
++ the late penalty is calculated {daily|per calendar day} from the {first day|due date} and {has no limit|does not stop} until all {arrears|obligations} are paid
+- do not be late, because {one day late|a single day} already costs {tiny}, and {every following day|every 24 hours} {adds more|the penalty keeps rising}
++ a borrower who is {in arrears|late} for {days} days will pay a penalty of {days} times {tiny}, because the {sanction|late fee} is {counted per day|multiplied by the number of days}
++ default interest of {pct} a day is {added|charged} to the {bill|remaining principal}, so {the longer the wait|with each day of delay} the debt {gets bigger|keeps swelling}
++ as long as the bill is {unpaid|in arrears}, the system adds a {penalty|collection fee} of {tiny} every {day|24 hours} to {your} account
++ late payment for {goods|a pay later purchase} is subject to a daily {charge|cost} of {pct} of the value of the {transaction|instalment}, {accumulated|added up} until {it is paid|the day of payment}
+
+[safe dailyPenalty]
++ a late payment costs a single penalty of {tiny} per instalment, and this amount does not {increase|rise} {every day|even if the delay gets longer}
++ if the payment is made {after|later than} the {date}, there is still a grace period of {days} days without any {penalty|extra cost}
++ {we} will not charge a daily {penalty|late fee}, but {your} payment {history|record} may {suffer|get worse} after frequent delays
++ a reminder is sent {every day|once a day} starting {days} days before the due date so that {you} will not {forget|be late} to pay the {instalment|bill}
++ interest is calculated per month at {pct} of the {principal|remaining principal} and is already part of the instalment paid on the {date} of each month
+
+[deducted]
++ out of the approved loan of {loan}, the money {that reaches the account|received} is {smaller|reduced} because {an administration fee|a service fee|a commission} of {pct} is {cut|taken} at the start
++ the {service fee|platform fee|administration cost} is {taken directly|cut} from the {money paid out|loan}, but {you} must still {repay|pay instalments on} the full {loan}
++ the amount that is {transferred|sent} equals the loan minus {the administration fee, tax and stamp duty|the first month of interest and the service fee|a commission of {fee}}
++ {we} will {withhold|set aside} {fee} of the loan as a {management|handling} fee before {the rest|the money} is {sent|handed over} to {you}
+- you borrow {loan}, and what {arrives|you get} is already reduced by {fee} for the {administration|service} fee, but {the instalments are|the bill is} still based on {the full amount|{loan}}
++ the payout is made after {a reduction|a deduction} of {pct} for the {commission|processing fee}, so {the transfer|the money received} is lower than the {contract value|amount that was signed}
++ interest for the {first month|first {days} days} is {settled|deducted} {in advance|at payout}, so {you} will {only receive|just get} a part of the {loan}
++ {you} will not have to pay the administration fee separately because {fee} was already {taken by us|subtracted} from the {funds|loan} {when|before} it {was transferred|reached the account}
+
+[safe deducted]
++ out of the approved loan of {loan}, {you} will receive {the full amount|the entire {loan}} in the account without {a cut|a reduction} for {administration fees|service fees|commission}
++ the {service fee|platform fee|administration cost} of {tiny} is {billed separately|listed on the monthly bill} and is not {taken|cut} from the money that is paid out
++ every instalment that is {paid|deposited} reduces the {remaining principal|debt}, and {you} can see {the remaining bill|the details} in the app
+- get {pct} off {your first purchase|purchases over {fee}} with {months} monthly instalments, and the {price after the discount|total} is shown {in the cart|on the payment page}
++ the amount that is {transferred|sent} is the same as the loan in the contract, which is {loan}, and will {arrive|be received} within {days} working days
+
+[insurance]
++ every loan {automatically|directly} comes with {life insurance|credit protection|device protection} at a premium of {tiny} per month that is {added to|billed with} {your} instalment
++ {you} must {buy|take out} {an insurance policy|a protection product} from {a partner|a company} chosen by {us|the lender} so that the {loan can be processed|application is approved}
++ by {accepting|applying for} this loan, you are {also registered|considered enrolled} in the {credit insurance|payment protection} programme and will {pay|bear} the premium until the end
++ the {insurance premium|protection fee} of {pct} of the principal is {charged to|carried by} the borrower and cannot be {cancelled|removed} for {months} months
++ the option for {extra cover|goods insurance} is already {ticked|active} from the start, and a cost of {tiny} will {appear on the bill|be added} {every month|to every transaction}
+- your phone instalment is {bundled|packaged} with {screen protection|an extended warranty|insurance} for {tiny} a month, so {the bill is a little higher|its cost is billed too} {and it cannot be taken out|until everything is paid}
++ {we} will enrol {you} in the {credit life insurance|protection product} of {a partner|an affiliated company} and {bill|include} the premium in the {instalment|total loan}
++ applications without {insurance|credit protection} cannot be {continued|served}, so the {premium|contribution} of {fee} becomes part of {your} {obligation|bill}
+
+[safe insurance]
++ {life insurance|credit protection|device protection} is optional, and {you} can still {apply for|get} the loan {without taking it|after declining it}
++ this loan does not {come with|include} {insurance|a protection product}, so no premium is {added to|billed with} {your} instalment
++ the box for {extra cover|insurance} is left empty, and a premium of {tiny} is only {paid|charged} if {you} {ticked it personally|chose it knowingly}
++ {you} can {cancel|stop} the insurance {at any time|within {days} days}, and the {premium|money} already paid is {refunded|not billed again}
++ the {laptop|phone|fridge} that {you} bought comes with an official warranty of {months} months from the {factory|distributor} at no extra cost
+
+[early]
++ a borrower who {settles|closes} the loan before {the due date|the term ends} {is charged|must pay} {a penalty|a closing fee} of {pct} of the remaining principal
++ {faster|early} repayment does not reduce the {interest|total bill}, so {you} must still pay {all instalments|the full interest} up to month {months}
++ if {you} wanted to {pay everything at once|clear the debt sooner}, the interest for the remaining {months} months is {still billed|not dropped} by {us|the lender}
++ the loan {may|can} not be settled before month {months}, and {a breach|settling before that} costs {a fine|compensation} of {fee}
+- want to {finish first|close the debt sooner}? you can, but {you still pay all of the interest|there is a fee of {fee}}, so the total is {the same|not any cheaper}
++ there is no {discount|relief} on interest for borrowers who {pay faster|settle in the middle of the term}, because {interest is calculated at the start|the total obligation is fixed}
++ early settlement must be {requested|announced} {days} days in advance and costs {an administration fee|a charge} of {fee} {plus|and} {one month|two months} of interest
++ {extra payments|payments above the instalment} are {kept|treated} as the instalment of the next month, and there is no {reduction of interest|benefit at all} for {settling first|finishing sooner}
+
+[safe early]
++ a borrower who {settles|closes} the loan before {the due date|the term ends} is not charged {a penalty|a closing fee} and only pays the remaining principal
++ {faster|early} repayment reduces the {interest|total bill}, because the interest for the {months} months that are left is {dropped|no longer billed}
++ {you} may {pay more than the instalment|make larger payments} at any time, and the extra {directly reduces|is used to lower} the principal {free of charge|without a penalty}
+- want to pay off the loan sooner? {contact customer service|open the settlement menu} to see the {settlement amount|remaining principal}, then {transfer|pay} at no extra cost and {the interest of the next months is gone|the contract is closed at once}
++ after the {settlement|last instalment} is {received|confirmed}, {we} will send {you} a letter confirming full payment within {days} working days
+
+[autodebit]
++ {you} authorised {us|the lender} to {withdraw|debit|take} money from {the bank account|the digital wallet|the salary} on the {date} of each month without {confirmation|notice} beforehand
++ instalments will be {taken|withdrawn} {automatically|directly} from the {bank account|debit card|e-wallet} that is {linked|registered} on {every due date|the {date} of each month}
++ if the balance is {not sufficient|too low}, the system will {try to withdraw again|repeat the debit} {every day|{days} days later} from all accounts that {you} {registered|have in the app|added}
++ the recurring payment {feature|service} is {active|running} from the moment the loan is approved, so {your} money {leaves by itself|moves to us} when the bill is {issued|due}
+- no need to {bother with paying|remember the date}, as soon as {your salary arrives|money comes in} the instalment is {taken by us right away|automatically cut} from your {account|digital wallet}
++ this {debit|withdrawal} mandate is valid until the whole {obligation|loan} is settled and cannot be {revoked|cancelled} by the borrower
++ {we} may {empty|use} the balance of {your} {savings|digital wallet} to {cover arrears|pay the instalment} whenever {money comes in|it is needed}
++ the bank will move {fee} from {your} account to the account of the lender every {month|two weeks} {based on|under} the mandate {signed|accepted} at payout
+
+[safe autodebit]
++ {we} will not {withdraw|debit|take} money from {your} {bank account|digital wallet|salary} without permission, and every instalment is {paid|transferred} by the borrower personally
++ instalments can be paid {at an ATM, in a shop or by bank transfer|through a virtual account or at a cash desk} no later than the {date} of each month
++ the automatic debit {feature|service} is {not active|switched off} by default, and {you} can {turn it on|activate it} at any time in the {settings|payment menu}
++ each time a bill is {issued|due}, {you} will receive a payment code that is valid for 24 hours and can be used at {any bank|the nearest shop}
++ keep the {transfer|payment} receipt until {the instalment is shown as paid|the loan balance is updated}, because {we} may need it if {there is a difference|something goes wrong}
+
+[privateChannel]
+- {please|just} {chat with|contact} our {admin|agent} on {a personal WhatsApp number|WhatsApp} starting with {0812|0857|0878} to {apply for a loan|get the payout}, {there is no need to use the app|our office is closed}
+- {download|install|get} the loan app through {this link|the APK file we sent}, because it is {not yet|no longer} on the Play Store, then allow {installs from unknown sources|the installation}
+- send a photo of your {ID card and a selfie|ID card and bank book} over {Telegram|WhatsApp|an Instagram message} to our {officer|admin} so that {the data can be processed|a loan of {loan} can be made}
+- congratulations, your number was {selected|registered} for a loan of {loan}, {reply to this message|click the following link} with {your name and account number|your full details} to {collect it|continue}
+- first turn off {Play Protect|the antivirus} on your phone, then {open the file|install the app} that our {agent|admin} sent you by {chat|private message}
++ the whole application is {served|handled} through {a private conversation|a Telegram group|the WhatsApp account of an officer}, and {you} will not {find|see} this service on {an official website|an app store}
+- {tell|send} our {officer|admin} the {one-time|verification} code that arrives on your phone so that {your account can be activated|the loan is unlocked}
+- a loan of {loan} is available for the owner of this number, {check the short link below|contact the WhatsApp number below}, {this message goes to selected numbers|do not share it with others}
+- {for details|if you are interested|serious only}, {contact|text|message} {Mrs Rina|Mr James|Kevin|Linda|Miss Tara} on {0812-3344-1290|+44 7700 900123|555-010-7788}
+- {contact|call|chat with} {me|our salesman} {Diane|Henry|Sarah|Anton} on {0878-2219-0034|+1 555 010 0098} {for the payout|if you want to borrow|to get help with the process}
+- to apply, {simply|you can} {send a WhatsApp|reply by text} to {0812-3344-1290|+44 7700 900123}, then {I|our salesman} will {arrange everything|help you until it is paid out}
+
+[safe privateChannel]
+- {download|install|get} our official app only from {the Play Store or App Store|the official app store}, and do not {install APK files|open links} that are sent by {chat|text message|private message}
++ {we} will never {offer loans|ask for personal data} through {personal WhatsApp numbers|text messages|Telegram}, so {ignore|report} messages that claim to come from us
+- do not {give|send} your {one-time|verification} code, {a photo of your ID|your password} or your PIN to anyone, including people who claim to be our {officer|admin}
+- for questions about {instalments|loans|bills}, {use the chat in the app|call customer service at 555 0100|visit a branch} on working days from 8 am to 5 pm
++ {we} will send {reminders|a copy of the contract|the payment receipt} to the {email address|number} that {you} registered, and these messages never contain {download links|requests for data}
+- {for details|if you have questions}, {contact|call} {customer service|the branch} on {1500 123|(021) 555 0100} or {see our official website|visit the nearest branch}
+- {please|later} call {Diane|Henry|mum} on {0878-2219-0034|+1 555 010 0098}, {my phone is out of battery|she has the key to the house}
+
+[rush]
+- this {offer|promotion|limit} {ends|expires} in {days} {minutes|hours}, so {apply|take it|accept} right now before {the chance is gone|it is too late}
+- {only|just} {days} {spots|places} left at {pct} interest, {first come, first served|do not let others get ahead of you}, {register|tap apply} now
+- {tomorrow|from midnight} the interest {goes up|returns to normal}, so {do not wait any longer|decide tonight} if you want {a cheap loan|a limit of {loan}}
++ {you} must {sign|accept} the contract within {days} {minutes|hours}, and if {this time passes|no signature arrives} the limit of {loan} will be {cancelled|given to someone else}
+- {no need|do not take too long} to {read all the terms|think about it}, {time is almost up|the countdown is running}, simply {tap agree|take the loan}
+- {last|once in a lifetime} chance to {get a limit of {loan}|get a discount on the administration fee}, {it is gone tomorrow|it will not be repeated}, {hurry|be quick} and apply
+- only {tonight|for the next {days} hours} the administration fee is {free|half price}, so {quickly|hurry and} {finish your application|claim it} before {time runs out|all places are taken}
+- your limit of {loan} {will disappear|will be withdrawn} if it is not {paid out|used} {today|tonight}, {cash it now|do not regret it later}
+
+[safe rush]
+- {there is no need to|do not} hurry, {first read|study} all the {terms|costs} and compare them with other offers, because this {offer|rate} is valid until {the end of the year|next month}
++ {you} will have {days} days to {read|study} the contract before {signing|deciding}, and the {limit|interest} on offer does not change during that time
++ after signing, {you} can still cancel the loan within {days} days without {a fee|giving a reason}, simply by {returning the money|sending an email}
++ the {verification|application} takes {days} {working days|hours}, and the result is {sent by email|shown in the app}
+- borrow according to what you {need|can afford}, and {first check|make sure} that an instalment of {fee} per month does not get in the way of {living costs|the needs of your family}
+
+[safe general]
++ a loan of {loan} is repaid in {months} instalments of {fee} each, with interest of {pct} per month as {written|stated} on the first page
+- buy a {laptop|motorcycle|fridge|phone} for {loan} with a down payment of {fee} and a term of {months} months, {with free shipping|delivered within {days} days}
++ {the company|the lender} is a {licensed|registered} legal entity supervised by the financial services authority, with an office address that {is listed on the website|can be visited}
++ {your} personal data is {stored|protected} as the law requires and is only {used|needed} to {process the loan|check the identity}
++ the total amount to pay is {loan}, made up of the principal, interest of {pct} per month and an administration fee of {tiny} that is paid once
++ complaints will be {answered|handled} within {days} working days, and disputes that remain can be taken to {an independent body|the district court}
++ {you} will be responsible for the accuracy of the {data|documents} provided and {must|should} update them after {moving house|changing jobs}
+- see the {instalment simulation|list of costs} for a term of {months} months {on the product page|in the app} before {choosing|signing}, so that you know {the amount to pay|the total}
++ the loan can be {used|spent} for {business capital|school fees|home renovation}, but not for {activities that break the law|gambling}
++ instalments are due on the {date} of each month, and if this is a public holiday the payment {can be made|is accepted} on the next working day
+- thank you for {paying your instalment|using our service}, we have received your payment of {fee} for this month and there are {months} instalments left
++ the word {tenor|instalment|principal} in this agreement has the {meaning|definition} given in {appendix|section} {num}

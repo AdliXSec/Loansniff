@@ -1,0 +1,68 @@
+# Patterns for whole messages about loans, written for this project with the help of Claude. Names, numbers and links are made up.
+# The rules of this format are explained at the top of messages_id.txt.
+@name = Anna | Mark | Mrs Lee | David | Grace | Mr Hughes | Tom | Priya
+@firm = QuickCash Partners | Golden Trust Loans | Easy Fund Group | Prime Relief Finance | Rapid Money Co
+@bank = Northfield Bank | Harbour Credit Union | Maple Finance | Riverside Bank
+@phone = +44 7700 900123 | 555-0142 | +1 (555) 010-7788 | wa.me/447700900456 | 0812-3344-1290
+@link = bit.ly/fast-cash7 | loan-now.example.xyz | tinyurl.com/claim-loan | cash-vip.example.site/app
+@loan = $500 | $1,000 | $2,500 | $5,000 | $10,000 | £3,000
+@fee = $25 | $49 | $75 | $120 | £60
+@part = $45 | $88.50 | $132 | $210
+@day = 3rd | 8th | 12th | 17th | 21st | 25th
+@n = 3 | 6 | 10 | 12 | 24
+
+[scam]
+Good day, I am {name} from {firm}. Your loan of {loan} is {approved|ready}.\nBefore we can release it you need to pay the {insurance|processing} fee of {fee}. This money is {refundable|returned with the loan}. Send the receipt to {phone} and you will have the funds within {10|30} minutes.
+Need money now? {firm} lends up to {loan} with no credit check, no papers and {guaranteed|100%} approval. Just message {name} on WhatsApp {phone}.
+Sorry, your {loan} is {frozen|on hold} because one digit of your account number is wrong. Pay {fee} to correct it today, or {a daily penalty starts|we pass your case to the police}. Contact {phone} once it is paid.
+Final notice for {name}. You are {3|5|9} days late with {firm}. If we do not see payment by {3 pm|tomorrow morning}, {your photo goes to everyone in your phone|we call your family, your friends and your boss}. Do not try to hide, we have all your data.
+Our loan app is {not in the store yet|moving to a new server}, please install it from {link}. If your phone warns you, choose install anyway and allow contacts, messages and photos. Your limit of {loan} opens right after.
+Dear {bank} customer, your loan limit has gone up to {loan}. To activate it, tell our officer {name} the code you just received at {phone}. {The code is valid for 3 minutes|Do not discuss this with anyone else}.
+Your number was {selected|drawn} for an interest free loan of {loan}. Log in at {link} with your {online banking password|card number and PIN} before midnight to receive it.
+We can {erase|wipe out} all your online loans. The service costs only {fee}, paid in advance to {name}. Send your ID, your address and a list of your debts to {phone} today, only {5|7} places left.
+Loan Approval Letter, {firm}\nName: {name}\nAmount: {loan}\nTerm: {n} months\nStatus: APPROVED, WAITING FOR {ACTIVATION|RELEASE} FEE\nPlease send {fee} in {gift cards|crypto} to our manager within two hours. The payout cannot be made before the fee has arrived.
+Thank you for your patience. Your file is on the director's desk. We received the fee yesterday, but today there is one more charge of {fee} for the {transfer certificate|account validation}. This is really the last payment. If you cancel, the money you have paid is lost.
+By installing this app you accept the following. We read your contacts, messages and gallery. A loan of {loan} is paid out after a cut of {30|40} percent. The term is {7|14} days and renews itself for {fee}. If you are late we may inform all of your contacts. Complaints by WhatsApp only: {phone}.
+{Greetings|Hello}, we are {firm}, a {private|Christian} lender offering loans at {2|3}% yearly interest with no collateral. Interested persons should {reply with name, age and amount needed|contact {phone}}.
+Please send the money to this new account instead, {name}, 4410 2287 9913. The old one is closed. Text me when it is {done|sent}.
+Congratulations! Your number won {$50,000|£25,000|a new car} in the {year-end draw|loyalty program}. Your prize PIN is 88DF3. Claim it at {link} or call {phone}.
+Mum, my phone broke and this is my new number. I need {fee} for a bill {today|right now}. Can you transfer it to this account? Please do not call, {I am in a meeting|the speaker is broken}.
+Your {bank} account is {locked|restricted} after unusual activity. {Verify|Confirm} your card number and PIN at {link} within {2|24} hours or lose access.
+Your loan of {loan} is on hold because your score is too low. Add a deposit of {fee} to raise the score and everything is paid out together. {name}, {firm}
+Part-time job: {rate videos|review shops} and earn {fee} a day. Top up {fee} first to unlock the next task and withdraw your earnings. Message {phone}.
+
+[ad]
+Personal loans from {bank}: {loan} from {6.9|8.9|11.5}% APR, repaid over {n} months. Apply in our app or in a branch. Subject to status. {bank} is authorised and regulated.
+Get your new {laptop|phone|sofa} today and pay in {n} interest free instalments of {part}. Offer ends on the {day}. Terms apply, see the product page.
+{20|30|50}% off everything this weekend! Use the code SAVE at checkout. Free delivery on orders over {fee}.
+Open an account at {bank} and receive a {fee} welcome bonus after your first salary payment. Details in any branch or on our website.
+
+[safe]
+Dear {name}, instalment {n} of {part} is due on the {day}. You can pay in the app, at an ATM or in a branch. Please ignore this message if you have already paid. {bank}
+We have received your payment of {part}. The balance of your loan can be seen in the {bank} app. Thank you.
+Your loan of {loan} has been sent to your account. Schedule: {n} payments of {part}, starting next month on the {day}. There is nothing to pay before the first instalment. A copy of the contract is in your email.
+We are sorry, we cannot approve your application after checking your {credit history|income}. You may apply again in {3|6} months. This application was free of charge.
+BEWARE OF FRAUD. {bank} never asks for a fee before a loan is paid out, never offers loans through WhatsApp and never asks for your PIN or a code. Do not answer such messages and report them to us.
+Loan Agreement\n1. The lender gives the borrower {loan}. The full amount is paid out.\n2. Interest is {1|1.5|2}% per month and does not change.\n3. The loan is repaid in {n} instalments of {part} on the {day} of each month.\n4. A late payment costs a single fee of $10.\n5. The borrower may repay early without a penalty.\n6. Data is only used to process this loan.
+Hi {name}, I still owe you {fee} from last week. I will pay you back on Friday when my salary comes in. Thanks again for helping me out!
+Your code is {482913|770254|193066}. Do NOT share it with anyone, including people who say they work for {bank}. It expires in 5 minutes.
+Late payments are charged {0.1|0.2|0.3}% per day of the remaining principal and total costs will never exceed the loan amount. Credit life insurance is required and its premium is part of the instalment. Early repayment costs {2|3}% of the remaining principal. All costs are explained before you sign.
+Hello {name}, thank you for contacting customer service. You can repay your loan early at any time in the menu My Loan. The remaining principal is {loan}. We do not charge a penalty. Is there anything else we can help you with?
+I read that illegal lenders {harass the contacts of victims|ask for money first and then vanish}. It happened to {name} too. If you need a loan, better go to a bank or a credit union you can visit.
+My account number for the gift is 4410 2287, everyone puts in $10. Tick your name in the group when you have paid.
+Your top-up of {fee} was successful. Your balance is {part} and your plan is valid until the {day}. Thank you.
+You received {part} from {name} on the {day}. If you do not recognise this payment, call the number on the back of your card.
+I am outside already, where are you? My battery is nearly empty, call {name} if you cannot reach me.
+
+[ad privateChannel]
+Cash against your car title, rates from {1.2|1.9}% a month, fast process, refinancing possible. Call or text {name} {phone}.
+Personal loans up to {loan} for card holders, {no processing fee|paid in 3 days}. Interested? Contact {name} on {phone}.
+We help you settle credit cards and loans with {30|50}% off, all legal. Talk to {name} on WhatsApp {phone}.
+Hi {name}, I can arrange a loan without collateral up to {loan}. Just reply to this text if you want it.
+
+[scam privateChannel]
+Private loan of {loan} at 2% a year, no papers, no visit, paid at once. Chat with {name} on {phone}.
+
+[ad safe]
+Apply for a loan at any {bank} branch or in our official app. Rates from {6.9|8.9}% APR. {bank} is authorised and regulated.
+Car finance from {bank}, offer valid until the {day}. See the calculator on our website and apply at an official dealer.

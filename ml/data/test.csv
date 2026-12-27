@@ -1,0 +1,20 @@
+# Data uji: kalimat ASLI dari syarat pinjaman, iklan, SMS, atau laporan korban. Jangan pernah dipakai untuk melatih.
+# Satu baris satu kalimat: label,kalimat. Koma di dalam kalimat boleh. Lebih dari satu risiko: shaming+contacts
+#
+# contacts        minta akses kontak, SMS, atau galeri
+# payFirst        minta uang sebelum pinjaman cair
+# shaming         menghubungi keluarga, teman, kantor, atau menyebarkan data
+# guaranteed      pasti cair, tanpa dicek
+# change          syarat atau bunga bisa diubah sepihak
+# rollover        pinjaman diperpanjang sendiri
+# dailyPenalty    denda yang bertambah tiap hari
+# deducted        biaya dipotong dari uang yang cair
+# insurance       asuransi wajib atau otomatis ikut
+# early           lunas lebih cepat tetap kena biaya atau bunga penuh
+# autodebit       uang ditarik otomatis
+# privateChannel  lewat chat pribadi, tautan, atau file APK
+# rush            mendesak supaya cepat memutuskan
+# safe            kalimat biasa. Usahakan setengah dari semua baris, termasuk kalimat seperti "kami tidak ..."
+#
+# Hapus nama orang dan nomor telepon sebelum menyimpannya di sini.
+label,text
