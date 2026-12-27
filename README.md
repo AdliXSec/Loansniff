@@ -7,6 +7,8 @@ project looks for signs of a scam and marks the risky sentences. Then see what t
 
 Started on 26 December 2026 for the Global FinTech Innovation Challenge 2026.
 
+**Try it:** https://loansniff.vercel.app
+
 ## What it does
 
 - **Judges the whole message:** does it resemble a loan scam?
@@ -44,20 +46,21 @@ licence, so they are not part of the training or of this repository.
 
 | Test | Scams found | Others marked by mistake |
 | --- | --- | --- |
-| Loan messages written for this project, cross-validation | 97% | 4.4% |
-| 2,095 real English messages (Scam Shield test) | 87% | 2.8% |
-| 1,143 real Indonesian SMS | 69% | 3.7% |
-| 600 real SMS from loan brokers | 17% flagged | no others in this set |
+| Loan messages written for this project, cross-validation | 91% | 4.8% |
+| 2,095 real English messages (Scam Shield test) | 87% | 3.3% |
+| 1,143 real Indonesian SMS | 71% | 5.4% |
+| 1,000 real SMS that Indonesians reported as a scam | 71% | no others in this set |
 
-The last row is mostly brokers who offer loans from a private number: unwanted ads, but not proven scams. Reported scams
-are hard as well. On 350 other SMS that Indonesians reported as a scam, 49% were flagged; the labels of that set are rough.
+None of these real messages were used for training. The training data of this version was written after reading mistakes
+of the version before it on other messages from the source of the last row, so expect a little less elsewhere. Some of
+those reports are not loan scams at all: gambling ads count as ads here, not as scams.
 
-For risky sentences, the model alone finds 63% of short ones (0% false alarms) and 45% of those between harmless
-sentences (3.3%), on patterns it never saw. The fixed patterns are not counted in these numbers. All results are in [`backend/ml/REPORT.md`](backend/ml/REPORT.md).
+For risky sentences, the model alone finds 79% of short ones (0.5% false alarms) and 69% of those between harmless
+sentences (2.8%), on patterns it never saw. The fixed patterns are not counted in these numbers. All results are in
+[`backend/ml/REPORT.md`](backend/ml/REPORT.md).
 
 Compressed to 352 MB, the model uses about 0.5 GB of memory and 0.1 seconds per sentence on a laptop.
 
-These results are of version 3, the model in use. `backend/ml/train.py` and `backend/ml/data` already hold the changes for version 4.
 To train it yourself, open `backend/ml/train.ipynb` in Google Colab with a T4 GPU and choose Run all.
 
 Fixed text patterns run next to the model, and the page shows which of the two found something. The cost has no AI

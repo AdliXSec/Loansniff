@@ -92,7 +92,7 @@ export const TEXT = {
   again: 'Play again', check: 'Check a real offer',
   method: [
     ['h', 'The scam check'], ['p', 'A language model reads the text twice: once as a whole, to compare it with scams, ads and normal messages, and once sentence by sentence, to find 13 kinds of risky terms. Fixed patterns run next to it. The page says which of the two found something.'],
-    ['p', 'We trained the model for this project. It learned from real scam messages, from their translations into Indonesian, and from loan texts written for the training with the help of AI. In our test with 1,143 real Indonesian SMS it found 69% of the scams, and wrongly suspected 3.7% of the other messages.'],
+    ['p', 'We trained the model for this project. It learned from real scam messages, from their translations into Indonesian, and from loan texts written for the training with the help of AI. In our test with 1,143 real Indonesian SMS it found 71% of the scams, and wrongly suspected 5.4% of the other messages.'],
     ['a', 'Training data: Scam Shield (CC BY 4.0)', 'https://huggingface.co/datasets/rasheq/scam-shield-sms'], ['a', 'Training data: everyday sentences from Tatoeba (CC BY 2.0)', 'https://tatoeba.org'],
     ['h', 'The real rate'], ['p', 'LoanSniff compares the money you really receive with every payment you make. It looks for the rate at which both are worth the same (the internal rate of return), then turns it into a yearly rate with compounding.'],
     ['p', 'Ads usually show a flat rate: interest on the full loan, even after you have paid most of it back. That is why a “3% a month” loan paid over a year really costs about 5% a month.'],
