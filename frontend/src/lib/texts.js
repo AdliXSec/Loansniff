@@ -25,7 +25,7 @@ export const TEXT = {
   examples: [
     ['A scam-like offer', 'Fast cash loan Rp5,000,000, 5x Rp1,100,000. No credit check! Chat via WhatsApp. Transfer the Rp200,000 deposit before the loan is sent. The app will access your contacts and we may contact your family if you are late.'],
     ['A long contract', 'Loan agreement. The lender gives the borrower a loan of Rp3,000,000. The loan is repaid in 6 instalments of Rp590,000 every month. Payments are made in the app or at a branch. The lender explains all costs before signing. To speed up service, the app reads the contact list and the photos on the borrower’s phone. A copy of this agreement is sent by e-mail. The late fee is 0.3% per day. The lender may change these terms at any time without notice. If the borrower does not answer, we notify family and employer. Questions can be asked in the app from 8 am to 5 pm.'],
-    ['Phone on paylater', 'Get your new phone today! Price Rp1,000,000. Just 3x Rp390,000, admin fee Rp50,000. Late fee 0.5% per day.'],
+    ['Phone, pay later', 'Get your new phone today! Price Rp1,000,000. Just 3x Rp390,000, admin fee Rp50,000. Late fee 0.5% per day.'],
     ['30-day cash loan', 'Borrow Rp1,000,000, admin fee Rp150,000 deducted from the loan. Pay back Rp1,200,000 in 30 days. Loan is automatically extended if unpaid.'],
     ['“0% interest”', '0% interest instalments! Laptop price Rp6,000,000, 6x Rp1,000,000. Admin fee 7%. Today only!'],
     ['US pay-in-4', 'Borrow $300, 4 payments of $80 every two weeks, $10 fee. Late fee $15.'],
@@ -98,7 +98,7 @@ export const TEXT = {
     ['p', 'Ads usually show a flat rate: interest on the full loan, even after you have paid most of it back. That is why a “3% a month” loan paid over a year really costs about 5% a month.'],
     ['p', 'There is no AI in this calculation. The same offer always gives the same numbers.'],
     ['h', 'Your text'], ['p', 'For the scam check, the text goes to our own server and to no other company. Phone numbers, e-mail addresses, links and long numbers are replaced in your browser before that. Names are not, so leave them out. The server answers and does not save the text. The cost is calculated in your browser.'],
-    ['h', 'The legal limits'], ['p', 'The limits are for consumer loans on licensed Indonesian online lending platforms: 0.3% of the loan per day up to 6 months and 0.2% above that, the same for late fees, and 100% of the loan for everything together. A month counts as 30 days, as in the regulation’s own examples. Paylater from a bank or finance company follows other rules.'],
+    ['h', 'The legal limits'], ['p', 'The limits are for consumer loans on licensed Indonesian online lending platforms: 0.3% of the loan per day up to 6 months and 0.2% above that, the same for late fees, and 100% of the loan for everything together. A month counts as 30 days, as in the regulation’s own examples. Pay-later loans from a bank or finance company follow other rules.'],
     ['a', 'Read the regulation: SEOJK 19/SEOJK.06/2025 (OJK, in Indonesian)', 'https://ojk.go.id/id/regulasi/Pages/SEOJK-19-SEOJK06-2025-Penyelenggaraan-LPBBTI.aspx'],
     ['h', 'What it cannot do'], ['ul', ['It cannot tell whether a lender is licensed or honest. In Indonesia, ask OJK by phone on 157.', 'It only knows what the offer says. Costs that are not mentioned are not counted.', 'It assumes equal instalments, paid on time.', 'It can miss a risky sentence, or mark a harmless one.']],
     ['p', 'LoanSniff is an educational tool, not financial or legal advice.'],

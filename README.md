@@ -78,7 +78,7 @@ or a log. It keeps recent answers in memory under a fingerprint of the text. The
 - It can miss a scam, and it can suspect an honest message.
 - It cannot tell whether a lender is licensed. In Indonesia, ask OJK on 157.
 - The cost covers only what the offer mentions, and assumes equal instalments.
-- The legal limits do not cover paylater from banks and finance companies.
+- The legal limits do not cover pay-later loans from banks and finance companies.
 - It is an educational tool, not financial or legal advice.
 
 ## Run it
