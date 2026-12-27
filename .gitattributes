@@ -1,0 +1,2 @@
+# vps.sh and the Dockerfiles must keep Unix line endings, also when checked out on Windows
+* text=auto eol=lf

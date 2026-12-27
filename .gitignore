@@ -1,0 +1,12 @@
+node_modules
+.env
+.DS_Store
+__pycache__
+ml/out
+model
+*.zip
+# notes and tools of the author
+.claude
+DEVPOST.md
+VPS.md
+ml/bongkar_train_v4.ipynb
