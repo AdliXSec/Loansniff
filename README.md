@@ -32,7 +32,7 @@ vocabulary cut to Indonesian and English, fine-tuned for two tasks at once:
 | Training data | Licence |
 | --- | --- |
 | Messages from [Scam Shield](https://huggingface.co/datasets/rasheq/scam-shield-sms), partly translated into Indonesian with [`opus-mt-en-id`](https://huggingface.co/Helsinki-NLP/opus-mt-en-id) | CC BY 4.0; model Apache 2.0 |
-| Sentences and messages about loans, written for this project with the help of Claude (`ml/data`) | |
+| Sentences and messages about loans, written for this project with the help of Claude (`backend/ml/data`) | |
 | Everyday sentences from [Tatoeba](https://tatoeba.org) | CC BY 2.0 |
 
 Real Indonesian messages from
@@ -53,12 +53,12 @@ The last row is mostly brokers who offer loans from a private number: unwanted a
 are hard as well. On 350 other SMS that Indonesians reported as a scam, 49% were flagged; the labels of that set are rough.
 
 For risky sentences, the model alone finds 63% of short ones (0% false alarms) and 45% of those between harmless
-sentences (3.3%), on patterns it never saw. The fixed patterns are not counted in these numbers. All results are in [`ml/REPORT.md`](ml/REPORT.md).
+sentences (3.3%), on patterns it never saw. The fixed patterns are not counted in these numbers. All results are in [`backend/ml/REPORT.md`](backend/ml/REPORT.md).
 
 Compressed to 352 MB, the model uses about 0.5 GB of memory and 0.1 seconds per sentence on a laptop.
 
-These results are of version 3, the model in use. `ml/train.py` and `ml/data` already hold the changes for version 4.
-To train it yourself, open `ml/train.ipynb` in Google Colab with a T4 GPU and choose Run all.
+These results are of version 3, the model in use. `backend/ml/train.py` and `backend/ml/data` already hold the changes for version 4.
+To train it yourself, open `backend/ml/train.ipynb` in Google Colab with a T4 GPU and choose Run all.
 
 Fixed text patterns run next to the model, and the page shows which of the two found something. The cost has no AI
 in it: the real rate is the internal rate of return, found by bisection. The legal limits come from the regulation
@@ -80,38 +80,45 @@ or a log. It keeps recent answers in memory under a fingerprint of the text. The
 
 ## Run it
 
-The model (352 MB) is too large for GitHub. Unpack the zip that the training makes into this folder; that fills
-`model/`. Then, with Docker:
+The project has two parts: `frontend` is the page (React, hosted on Vercel) and `backend` is the API with the model
+(Docker, on a server).
+
+On your own computer, with Node.js 20.19 or newer:
 
 ```bash
-docker compose up -d --build                                      # http://127.0.0.1:8080
-DOMAIN=example.com docker compose --profile https up -d --build   # https://example.com, with Caddy
+node backend/server.mjs                             # the API on http://localhost:8080
+cd frontend && npm install && npm run dev           # the page on http://localhost:5173
 ```
 
-Without the model, only Node.js 20.12 or newer is needed. The page then says that the AI check is not available and
-uses the fixed patterns.
+Without the model, the page says that the AI check is not available and uses the fixed patterns. The model (352 MB) is
+too large for GitHub: unpack the zip that the training makes into `backend`, which fills `backend/model`. Then
+`docker compose up -d --build` in `backend` starts the API together with the model.
 
-```bash
-npm start                  # http://localhost:8080
-npm test
-python ml/test_serve.py    # tests of the model service, needs numpy
-```
+**Online.** The page and the API have to know each other's address:
 
-`vps.sh` installs it next to another application of mine that already uses ports 80 and 443 on the same server.
+| Where | Setting | Example |
+| --- | --- | --- |
+| Vercel, with root directory `frontend` | `VITE_API_URL` | `https://api.example.com` |
+| Server, in `backend/.env` | `ALLOWED_ORIGINS` | `https://loansniff.vercel.app` |
+
+On the server, `DOMAIN=api.example.com docker compose --profile https up -d --build` starts everything with a
+certificate. `backend/vps.sh` does the same next to another application of mine that already uses ports 80 and 443.
+
+**Tests:** `npm test` in `frontend` and in `backend`, and `python backend/ml/test_serve.py` (needs numpy).
 
 ## Code
 
 | File | What it does |
 | --- | --- |
-| `public/js/check.js` | Hides numbers, asks the model, puts the findings together |
-| `public/js/traps.js` | Fixed patterns |
-| `public/js/finance.js`, `parse.js` | Calculations, and reading numbers from the text |
-| `public/js/app.js`, `texts.js`, `quiz.js` | The page, its texts and the quiz |
-| `server.mjs` | Serves the page and passes questions on to the model, with a limit per visitor |
-| `ml/serve.py` | The model service, which is not reachable from the internet |
-| `ml/train.py`, `make_data.py`, `data/` | Training and its data |
+| `frontend/src/App.jsx`, `components/` | The page |
+| `frontend/src/lib/check.js` | Hides numbers, asks the model, puts the findings together |
+| `frontend/src/lib/traps.js` | Fixed patterns |
+| `frontend/src/lib/finance.js`, `parse.js` | Calculations, and reading numbers from the text |
+| `backend/server.mjs` | The API: only answers the page, passes questions on to the model, with a limit per visitor |
+| `backend/ml/serve.py` | The model service, which is not reachable from the internet |
+| `backend/ml/train.py`, `make_data.py`, `data/` | Training and its data |
 
 ## Made with
 
-JavaScript, HTML and CSS without libraries; Python with PyTorch, Transformers, ONNX Runtime and Tokenizers. Claude
+React and Vite, with the fonts Urbanist and Space Mono (SIL Open Font License); Node.js; Python with PyTorch, Transformers, ONNX Runtime and Tokenizers. Claude
 Code (Anthropic) was the coding assistant for the code, the tests, the texts and the synthetic training data.
