@@ -1,30 +1,35 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
-import { after, before, test } from 'node:test';
-import { makeServer } from '../server.mjs';
-import { analyse } from '../public/js/finance.js';
-import { TEXT } from '../public/js/texts.js';
-import { parseOffer } from '../public/js/parse.js';
-import { ROUNDS } from '../public/js/quiz.js';
-import { findTraps, TRAPS } from '../public/js/traps.js';
-
-let server;
-let url;
-before(async () => {
-  server = makeServer();
-  await new Promise((resolve) => { server.listen(0, '127.0.0.1', resolve); });
-  url = `http://127.0.0.1:${server.address().port}`;
-});
-after(() => { server.close(); server.closeAllConnections(); });
+import { readdirSync, readFileSync } from 'node:fs';
+import { test } from 'node:test';
+import { analyse } from '../src/lib/finance.js';
+import { toForm, toLate, toLateForm, toOffer } from '../src/lib/form.js';
+import { TEXT } from '../src/lib/texts.js';
+import { parseOffer } from '../src/lib/parse.js';
+import { ROUNDS } from '../src/lib/quiz.js';
+import { findTraps, TRAPS } from '../src/lib/traps.js';
 
 test('every risk and every quiz round has its texts', () => {
   assert.deepEqual(Object.keys(TEXT.traps).sort(), TRAPS.map((x) => x.id).sort());
   assert.deepEqual(Object.keys(TEXT.lessons).sort(), ROUNDS.map((x) => x.id).sort());
 });
 
-test('every text the page asks for exists', () => {
-  const html = readFileSync(new URL('../public/index.html', import.meta.url), 'utf8');
-  for (const [, key] of html.matchAll(/data-t(?:-label)?="(\w+)"/g)) assert.equal(typeof TEXT[key], 'string', key);
+test('every text the page asks for exists, and every text is used', () => {
+  const files = ['App.jsx', 'lib/format.js', ...readdirSync(new URL('../src/components/', import.meta.url)).map((name) => `components/${name}`)];
+  const code = files.map((name) => readFileSync(new URL(`../src/${name}`, import.meta.url), 'utf8')).join('\n');
+  const asked = new Set([...code.matchAll(/\bt\.(\w+)/g)].map(([, key]) => key));
+  for (const key of asked) assert.ok(key in TEXT, key);
+  const byLevel = ['danger', 'warn']; // t[level]
+  assert.deepEqual(Object.keys(TEXT).filter((key) => !asked.has(key) && !byLevel.includes(key)), []);
+});
+
+test('the form keeps every number of an offer', () => {
+  for (const offer of [...TEXT.examples.map(([, text]) => parseOffer(text)), ...ROUNDS.flatMap((round) => round.offers)]) {
+    const { principal, n, interval, payment, rate, fee, feeWhen } = offer;
+    assert.deepEqual(toOffer(toForm(offer)), { principal, n, interval, payment, rate: payment ? null : rate, fee: fee ?? 0, feeWhen });
+    if (offer.late) assert.equal(toLate(toLateForm(offer.late)).value, offer.late.value);
+  }
+  assert.equal(toOffer({ ...toForm(parseOffer('')), n: 'x' }).n, null);
+  assert.equal(toLate({ kind: 'loan', value: '' }), null);
 });
 
 // The page is in English, but it also has to read offers in Indonesian: the same examples again.
@@ -64,14 +69,4 @@ test('every example can be calculated and shows what it should', () => {
 test('the claim on the method page: 3% flat over a year is about 5% a month', () => {
   const r = analyse({ principal: 1_000_000, n: 12, interval: 'month', payment: null, rate: { pct: 3, per: 'month' }, fee: 0 });
   assert.ok(Math.abs(r.periodicPct - 5) < 0.2, String(r.periodicPct));
-});
-
-test('only public files are served, with the security headers', async () => {
-  const page = await fetch(url);
-  assert.equal(page.status, 200);
-  assert.match(page.headers.get('content-security-policy'), /connect-src 'self'/);
-  assert.equal((await fetch(`${url}/js/app.js`)).headers.get('content-type'), 'text/javascript; charset=utf-8');
-  for (const path of ['/server.mjs', '/package.json', '/..%2fserver.mjs', '/js/', '/%00']) assert.equal((await fetch(url + path)).status, 404, path);
-  assert.equal((await fetch(url, { method: 'POST' })).status, 405);
-  assert.equal((await fetch(url, { headers: { 'If-None-Match': page.headers.get('etag') } })).status, 304);
 });

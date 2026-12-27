@@ -2,7 +2,6 @@
 
 export const TEXT = {
   navOffer: 'Check an offer', navQuiz: 'Quiz', navMethod: 'How it works',
-  h1: 'Real loan offer or scam?',
   lead: 'Paste a message, an ad or a whole contract about a loan. The AI of LoanSniff looks for signs of a scam and marks the risky sentences. Then see what the loan really costs. It reads English and Indonesian.',
   checkText: 'Check this text', privacy: 'The text goes to our server for the check and is not saved. Phone numbers, e-mail addresses, links and long numbers are hidden first, in your browser. Leave out names.',
   costTitle: 'What does it really cost?', costLead: 'Calculated in your browser with fixed formulas, without AI.',
@@ -37,11 +36,10 @@ export const TEXT = {
   underpays: (short) => `These instalments add up to ${short} less than the loan. A number is probably wrong, or the offer leaves something out.`,
   feeTooBig: 'The fee is as large as the loan itself. Please check the numbers.',
   rLoan: 'Loan or price', rFee: 'Fee at the start', rReceived: 'What you really get', rInst: (n, p) => `${n} × ${p}`, rInterest: 'Interest', rFees: 'Fees', rExtra: 'EXTRA YOU PAY',
-  realYear: 'Real cost per year', free: 'No extra cost', over: 'over 100,000%',
+  realYear: 'Real cost per year', onTop: 'on top of the loan', free: 'No extra cost', over: 'over 100,000%',
   monthly: (ad, real) => `The interest looks like ${ad} a month. With fees, on the money you still owe, it is ${real}.`,
   dangerFirst: 'The text has serious warning signs. Read the clauses higher up on the page before you look at the price.',
   yearNote: 'This is the yearly rate including compounding. Short loans give very high numbers; use it to compare offers.',
-  extraPct: (pct) => `You pay ${pct} on top of the loan.`,
   capOk: (day, cap) => `${day} of the loan per day. That is within the legal limit of ${cap} for licensed Indonesian loan platforms. Legal does not mean cheap.`,
   capBad: (day, cap) => `${day} of the loan per day. That is above the legal limit of ${cap} for licensed Indonesian loan platforms.`,
   save: (periods, unit, left) => `If it can wait: set aside the same instalment and you have the full amount after ${periods} ${unit}. Compared with the loan you keep ${left}.`,
@@ -77,7 +75,7 @@ export const TEXT = {
     privateChannel: ['Offered through a private chat or an app file', 'Licensed lenders do not send offers by private message without your consent, and a file from outside the app store is a risk.', 'Where can I find you on the official list?'],
     rush: ['Pushes you to decide now', 'Pressure keeps you from comparing.', 'Is the offer still valid tomorrow?'],
   },
-  quizH1: 'Which loan is the cheapest?', quizLead: 'All three offers in a round have the same loan and the same schedule. Pick the one that costs the least. No calculator!',
+  quizLead: 'All three offers in a round have the same loan and the same schedule. Pick the one that costs the least. No calculator!',
   round: (i, n) => `Round ${i} of ${n}`, roundLoan: (p, n, u) => `You need ${p} and pay it back in ${n} ${u}.`,
   shoutRate: (pct, per) => (per === 'day' ? `Only ${pct} a day!` : `${pct} interest a month`), shoutPay: (n, p) => (n === 1 ? `Just pay back ${p}` : `Just ${n}× ${p}!`),
   fineNone: 'No admin fee', fineStart: (f) => `Admin fee ${f}, paid at the start`, fineEach: (f) => `Admin fee ${f} with every instalment`,
@@ -92,7 +90,6 @@ export const TEXT = {
   },
   score: (s, n) => `You found ${s} of ${n}`, scoreGood: 'Hard to fool! Try it on a real offer from your phone.', scoreMid: 'Offers are often hard to compare. Take a real one apart next.',
   again: 'Play again', check: 'Check a real offer',
-  methodH1: 'How it works',
   method: [
     ['h', 'The scam check'], ['p', 'A language model reads the text twice: once as a whole, to compare it with scams, ads and normal messages, and once sentence by sentence, to find 13 kinds of risky terms. Fixed patterns run next to it. The page says which of the two found something.'],
     ['p', 'We trained the model for this project. It learned from real scam messages, from their translations into Indonesian, and from loan texts written for the training with the help of AI. In our test with 1,143 real Indonesian SMS it found 69% of the scams, and wrongly suspected 3.7% of the other messages.'],

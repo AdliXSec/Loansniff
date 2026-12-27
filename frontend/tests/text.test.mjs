@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { parseAmount, parseOffer, toNumber } from '../public/js/parse.js';
-import { findTraps } from '../public/js/traps.js';
+import { parseAmount, parseOffer, toNumber } from '../src/lib/parse.js';
+import { findTraps } from '../src/lib/traps.js';
 
 const pick = (text, ...keys) => { const o = parseOffer(text); return keys.map((k) => o[k]); };
 

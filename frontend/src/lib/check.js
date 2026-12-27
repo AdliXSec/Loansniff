@@ -1,7 +1,7 @@
 // Prepares a text for the model, and puts what the model and the fixed patterns found into one result.
 import { findTraps, TRAPS } from './traps.js';
 
-// The same rules as ml/clean.py, which the model was trained with.
+// The same rules as backend/ml/clean.py, which the model was trained with.
 const EMAIL = /[\w.+-]+@[\w-]+\.[\w.-]+/g;
 const LINK = /https?:\/\/\S+|www\.\S+|\b[a-z0-9][a-z0-9.-]*\.(?:com|net|org|id|co|ly|me|xyz|site|info|link|app|top|example|uk|us|ru|cc|online|shop|vip|ga|tk|gl|io)\b(?:\/\S*)?/gi;
 const PHONE = /(?<![\d.,])(?:\+|\(|0|62)[\d\s().-]{7,}\d/g;
@@ -37,11 +37,11 @@ export function sentences(text) {
 }
 const words = (text) => text.match(/[\p{L}\d]*\p{L}{2,}/gu)?.length ?? 0;
 
-/** Sends a text to the model. Gives { state: 'done', ... } or { state: 'failed', why }. */
-export async function ask(text, send = fetch) {
+/** Sends a text to the model. `api` is the address of the backend. Gives { state: 'done', ... } or { state: 'failed', why }. */
+export async function ask(text, { send = fetch, api = '' } = {}) {
   const parts = sentences(text);
   try {
-    const answer = await send('/api/check', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ parts: parts.map(hide) }) });
+    const answer = await send(`${api}/api/check`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ parts: parts.map(hide) }) });
     const data = await answer.json();
     if (!answer.ok) return { state: 'failed', why: ['busy', 'too many'].includes(data.error) ? 'busy' : 'off' };
     return { state: 'done', message: data.message.kind, clauses: data.clauses.map((c) => ({ id: c.kind, quote: parts[c.part].trim() })), checked: data.checked, total: parts.length };

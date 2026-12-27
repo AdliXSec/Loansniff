@@ -1,0 +1,26 @@
+{
+  "name": "loansniff-frontend",
+  "version": "2.0.0",
+  "description": "The page of LoanSniff: is this loan offer a scam, and what does it really cost?",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test \"tests/*.test.mjs\""
+  },
+  "dependencies": {
+    "@fontsource-variable/urbanist": "^5.3.1",
+    "@fontsource/space-mono": "^6.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "vite": "^8.4.6"
+  }
+}

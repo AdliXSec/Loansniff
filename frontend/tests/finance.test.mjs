@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { analyse, latePenalty, penaltyRoom, solveRate } from '../public/js/finance.js';
-import { ROUNDS } from '../public/js/quiz.js';
+import { analyse, latePenalty, penaltyRoom, solveRate } from '../src/lib/finance.js';
+import { ROUNDS } from '../src/lib/quiz.js';
 
 const base = { principal: 1_000_000, n: 3, interval: 'month', payment: 390_000, rate: null, fee: 50_000, feeWhen: 'start', late: null };
 const near = (a, b, tolerance = 0.01) => assert.ok(Math.abs(a - b) <= tolerance, `${a} is not close to ${b}`);
