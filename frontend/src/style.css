@@ -215,6 +215,9 @@ noscript { display: block; padding: 24px; }
 @media (max-width: 1350px) {
   .d3, .d4, .d5 { display: none; }
 }
+@media (max-width: 1270px) {
+  .d1 { display: none; }
+}
 @media (max-width: 1000px) {
   .hero, .cost { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; }
   .receipt { grid-area: auto; }
@@ -236,7 +239,7 @@ noscript { display: block; padding: 24px; }
   .fields, .latebar { grid-template-columns: minmax(0, 1fr); }
   .receipt { padding-inline: 18px; font-size: 14px; }
   .part { margin-top: 56px; }
-  .d1, .d6 { display: none; }
+  .d6 { display: none; }
   footer { padding: 20px 16px 36px; }
   .d2 { width: 46px; top: 8px; right: 14px; }
 }
